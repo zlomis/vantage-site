@@ -1,684 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Vantage Clinical | Clinical Research in Kazakhstan</title>
-<meta name="description" content="Sovereign-backed clinical trial infrastructure in Kazakhstan. FDA-aligned protocols, 2-3x faster enrollment, 20-30% of Western cost." />
-<meta property="og:title" content="Vantage Clinical | Clinical Research in Kazakhstan" />
-<meta property="og:description" content="Sovereign-backed clinical trial infrastructure in Kazakhstan. FDA-aligned protocols, 2-3x faster enrollment, 20-30% of Western cost." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://vantage-ct.com/" />
-<meta property="og:site_name" content="Vantage Clinical" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Vantage Clinical | Clinical Research in Kazakhstan" />
-<meta name="twitter:description" content="Sovereign-backed clinical trial infrastructure in Kazakhstan. FDA-aligned protocols, 2-3x faster enrollment, 20-30% of Western cost." />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231B6FEA'/><text x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='900' font-size='22' fill='white'>V</text></svg>" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
-body{font-family:'Inter',sans-serif;background:#07091C;color:#fff;overflow-x:hidden;line-height:1.6}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit;text-decoration:none}
-ul{list-style:none}
-button{cursor:pointer;border:none;background:none;font-family:inherit}
-
-:root{
-  --blue:#1B6FEA;
-  --blue-dk:#1254C0;
-  --blue-lt:#4D8FF0;
-  --blue-faint:rgba(27,111,234,0.1);
-  --blue-border:rgba(27,111,234,0.22);
-  --bg:#07091C;
-  --bg2:#0C1030;
-  --bg3:#131840;
-  --bg4:#1A2050;
-  --border:rgba(255,255,255,0.07);
-  --border2:rgba(255,255,255,0.13);
-  --text:rgba(255,255,255,0.58);
-  --text2:rgba(255,255,255,0.85);
-  --r:12px;
-  --r-lg:18px;
-}
-
-::-webkit-scrollbar{width:5px}
-::-webkit-scrollbar-track{background:var(--bg)}
-::-webkit-scrollbar-thumb{background:#1e2460;border-radius:3px}
-
-/* NAV */
-.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 0;transition:.3s}
-.nav.scrolled{background:rgba(7,9,28,0.95);backdrop-filter:blur(20px);padding:13px 0;border-bottom:1px solid var(--border)}
-.nav-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:32px}
-.nav-logo img{height:26px;width:auto}
-.nav-links{display:flex;align-items:center;gap:28px}
-.nav-lk{font-size:14px;font-weight:500;color:rgba(255,255,255,0.6);transition:.2s;white-space:nowrap}
-.nav-lk:hover{color:#fff}
-.nav-cta{background:var(--blue);color:#fff!important;padding:9px 22px;border-radius:8px;font-weight:600;font-size:14px;transition:.2s}
-.nav-cta:hover{background:var(--blue-lt);box-shadow:0 4px 16px rgba(27,111,234,.4)}
-.hamburger{display:none;flex-direction:column;gap:5px;padding:4px}
-.hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:.3s}
-
-/* HERO - full width, text on left, video fills behind */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
-.hero-video{position:absolute;inset:0;z-index:0}
-.hero-video iframe{position:absolute;top:50%;left:50%;width:100vw;height:56.25vw;min-height:100%;min-width:177.77vh;transform:translate(-50%,-50%);pointer-events:none;opacity:.28}
-.hero-video::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,rgba(7,9,28,.95) 45%,rgba(7,9,28,.5) 100%)}
-.hero-content{position:relative;z-index:1;max-width:1280px;margin:0 auto;padding:140px 32px 96px;width:100%}
-.hero-pill{display:inline-flex;align-items:center;gap:8px;background:var(--blue-faint);border:1px solid var(--blue-border);padding:6px 16px;border-radius:6px;font-size:11px;font-weight:700;color:#6ba8f5;letter-spacing:.09em;text-transform:uppercase;margin-bottom:24px}
-.hero-title{font-family:'Space Grotesk',sans-serif;font-size:clamp(38px,5vw,66px);font-weight:700;line-height:1.05;letter-spacing:-.025em;margin-bottom:24px;max-width:700px}
-.hero-title span{color:var(--blue)}
-.hero-desc{font-size:17px;color:var(--text2);line-height:1.72;max-width:520px;margin-bottom:32px}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:8px;font-weight:600;font-size:15px;transition:.2s;font-family:'Inter',sans-serif;cursor:pointer;border:none}
-.btn-primary{background:var(--blue);color:#fff}
-.btn-primary:hover{background:var(--blue-lt);transform:translateY(-2px);box-shadow:0 8px 28px rgba(27,111,234,.4)}
-.btn-ghost{background:transparent;color:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.18)}
-.btn-ghost:hover{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.05)}
-
-/* HERO STATS - inline below CTA */
-.hero-stats{display:flex;gap:36px;flex-wrap:wrap}
-.hs{border-left:2px solid var(--blue-border);padding-left:16px}
-.hs-num{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;color:#fff;line-height:1}
-.hs-lbl{font-size:12px;color:var(--text);margin-top:3px}
-
-/* SCROLL */
-.hero-scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;color:var(--text);letter-spacing:.08em;text-transform:uppercase;z-index:1}
-.scroll-mouse{width:20px;height:32px;border:1.5px solid rgba(255,255,255,.2);border-radius:10px;position:relative}
-.scroll-wheel{width:3px;height:6px;background:var(--blue);border-radius:2px;position:absolute;top:5px;left:50%;transform:translateX(-50%);animation:sw 2s infinite}
-@keyframes sw{0%{opacity:1;top:5px}100%{opacity:0;top:16px}}
-
-/* SECTION */
-.section{padding:60px 0}
-.container{max-width:1280px;margin:0 auto;padding:0 32px}
-.sec-eye{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-.sec-eye::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--blue);flex-shrink:0}
-.sec-title{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,3.5vw,46px);font-weight:700;line-height:1.1;letter-spacing:-.02em;margin-bottom:16px}
-.sec-sub{font-size:16px;color:var(--text);line-height:1.72;max-width:620px}
-.sec-header{margin-bottom:40px}
-.t-blue{color:var(--blue)}
-.t-gold{color:#FACC15}
-.t-green{color:#22c55e}
-
-/* PROBLEM - stats as big callouts, not charts */
-.section-problem{background:var(--bg2)}
-.problem-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:40px}
-.prob-stat{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;text-align:center;transition:.3s}
-.prob-stat:hover{border-color:var(--blue-border);transform:translateY(-3px)}
-.prob-stat-num{font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:800;color:var(--blue);line-height:1;margin-bottom:10px}
-.prob-stat-lbl{font-size:13px;color:var(--text2);line-height:1.5}
-.prob-context{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r-lg);padding:36px 48px;text-align:center}
-.prob-context-title{font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin-bottom:16px;color:#fff}
-.prob-context-body{font-size:16px;color:var(--text2);line-height:1.82;max-width:860px;margin:0 auto}
-
-/* SOLUTION */
-.section-solution{background:var(--bg)}
-.sol-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:32px}
-.sol-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:28px;transition:.3s}
-.sol-card:hover{border-color:var(--blue-border);transform:translateY(-3px)}
-.sol-icon{width:46px;height:46px;border-radius:10px;background:var(--blue-faint);border:1px solid var(--blue-border);display:flex;align-items:center;justify-content:center;font-size:19px;color:var(--blue);margin-bottom:18px}
-.sol-card h3{font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:600;margin-bottom:9px}
-.sol-card p{font-size:13px;color:var(--text);line-height:1.65}
-.callout-250{background:linear-gradient(135deg,rgba(27,111,234,0.12),rgba(27,111,234,0.05));border:1px solid var(--blue-border);border-radius:var(--r-lg);padding:28px 36px;display:flex;align-items:center;justify-content:center;gap:28px}
-.c250-num{font-family:'Space Grotesk',sans-serif;font-size:60px;font-weight:800;color:var(--blue);line-height:1;flex-shrink:0}
-.c250-div{width:1px;height:52px;background:var(--blue-border);flex-shrink:0}
-.c250-txt{font-size:15px;color:var(--text2);line-height:1.65;max-width:480px}
-
-/* SHOWCASE */
-.section-showcase{background:var(--bg2)}
-.pharma-wrap{overflow:hidden;position:relative;margin:28px 0 40px;padding:2px 0}
-.pharma-wrap::before,.pharma-wrap::after{content:'';position:absolute;top:0;bottom:0;width:120px;z-index:2;pointer-events:none}
-.pharma-wrap::before{left:0;background:linear-gradient(to right,var(--bg2),transparent)}
-.pharma-wrap::after{right:0;background:linear-gradient(to left,var(--bg2),transparent)}
-.pharma-track{display:flex;gap:10px;animation:tick 40s linear infinite;width:max-content}
-@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.pharma-item{background:#fff;border-radius:8px;padding:9px 22px;display:flex;align-items:center;justify-content:center;height:52px;min-width:100px;flex-shrink:0}
-.pharma-item img{height:32px;width:auto;object-fit:contain;max-width:130px}
-
-/* VIDEO - custom overlay to hide YouTube chrome */
-.video-wrap{position:relative;border-radius:var(--r-lg);overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 32px 80px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.08)}
-.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:none;z-index:1}
-
-/* PLATFORM */
-.section-platform{background:var(--bg2)}
-.platform-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:36px}
-.platform-card{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:28px;transition:.3s}
-.platform-card:hover{border-color:var(--blue-border);transform:translateY(-3px)}
-.platform-icon{width:46px;height:46px;border-radius:10px;background:var(--blue-faint);border:1px solid var(--blue-border);display:flex;align-items:center;justify-content:center;font-size:19px;color:var(--blue);margin-bottom:18px}
-.platform-card h3{font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:600;margin-bottom:9px}
-.platform-card p{font-size:13px;color:var(--text);line-height:1.65}
-.cro-callout{background:linear-gradient(135deg,rgba(27,111,234,0.12),rgba(27,111,234,0.05));border:1px solid var(--blue-border);border-radius:var(--r-lg);padding:32px 40px;display:flex;align-items:flex-start;gap:24px}
-.cro-callout-ico{width:56px;height:56px;border-radius:12px;background:var(--blue-faint);border:1px solid var(--blue-border);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--blue);flex-shrink:0}
-.cro-callout h3{font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600;margin-bottom:6px;color:#fff}
-.cro-callout p{font-size:14px;color:var(--text2);line-height:1.7}
-
-/* HOW IT WORKS */
-.section-how{background:var(--bg)}
-.how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.how-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:28px;transition:.3s}
-.how-card:hover{border-color:var(--blue-border)}
-.how-step-num{font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--blue);text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:6px}
-.how-step-num::before{content:'';width:20px;height:1px;background:var(--blue)}
-.how-card h3{font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:600;margin-bottom:10px}
-.how-card p{font-size:13px;color:var(--text);line-height:1.65}
-
-/* COMPLIANCE */
-.section-fda{background:var(--bg2)}
-.fda-hero{background:var(--bg3);border:1px solid var(--blue-border);border-radius:var(--r-lg);padding:44px;margin-bottom:28px}
-.fda-q{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
-.fda-headline{font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,2.5vw,32px);font-weight:700;line-height:1.2;margin-bottom:6px}
-.fda-sub{font-size:15px;color:#6ba8f5;font-style:italic;margin-bottom:20px}
-.fda-body{font-size:15px;color:var(--text2);line-height:1.75;max-width:800px;margin-bottom:28px}
-.fda-link{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;padding:12px 24px;border-radius:8px;font-weight:600;font-size:14px;transition:.2s}
-.fda-link:hover{background:var(--blue-lt);transform:translateY(-1px)}
-.reg-row{display:flex;gap:16px;margin-bottom:28px;flex-wrap:wrap;align-items:center}
-.reg-logo{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:16px 24px;display:flex;flex-direction:column;align-items:center;gap:10px;min-width:110px;transition:.3s}
-.reg-logo:hover{border-color:var(--blue-border)}
-.reg-logo img{height:32px;width:auto}
-.reg-logo span{font-size:11px;font-weight:600;color:var(--text);letter-spacing:.05em;text-transform:uppercase}
-.reg-badges{display:flex;gap:10px;flex-wrap:wrap}
-.rbadge{display:inline-flex;align-items:center;gap:8px;background:var(--blue-faint);border:1px solid var(--blue-border);padding:8px 16px;border-radius:6px;font-size:12px;font-weight:600;color:rgba(255,255,255,.82)}
-.rbadge i{color:var(--blue);font-size:11px}
-
-/* CONTACT */
-.section-contact{background:var(--bg);position:relative;overflow:hidden}
-.section-contact::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(27,111,234,.06),transparent 65%);pointer-events:none}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;position:relative}
-.contact-lede{font-family:'Space Grotesk',sans-serif;font-size:clamp(26px,3vw,38px);font-weight:700;line-height:1.15;margin-bottom:16px}
-.contact-desc{font-size:15px;color:var(--text);line-height:1.72;margin-bottom:28px;max-width:420px}
-.c-details{display:flex;flex-direction:column;gap:12px}
-.c-item{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--text2)}
-.c-item i{color:var(--blue);width:16px;text-align:center;font-size:13px;flex-shrink:0}
-.c-item a:hover{color:var(--blue)}
-.form-box{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px}
-.form-ttl{font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;margin-bottom:24px}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.fg{margin-bottom:14px;position:relative}
-.fg input,.fg select{width:100%;background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:14px;color:#fff;font-family:'Inter',sans-serif;transition:.2s;-webkit-appearance:none;appearance:none}
-.fg input::placeholder{color:rgba(255,255,255,.28)}
-.fg input:focus,.fg select:focus{outline:none;border-color:var(--blue);background:rgba(27,111,234,.05)}
-.fg select option{background:var(--bg3)}
-.fg-arr{position:absolute;right:13px;top:50%;transform:translateY(-50%);color:var(--text);pointer-events:none;font-size:11px}
-.form-2col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.btn-submit{width:100%;background:var(--blue);color:#fff;padding:14px;border-radius:8px;font-size:15px;font-weight:600;font-family:'Inter',sans-serif;transition:.2s;margin-top:6px;cursor:pointer;border:none;display:flex;align-items:center;justify-content:center;gap:10px}
-.btn-submit:hover{background:var(--blue-lt);transform:translateY(-1px);box-shadow:0 6px 20px rgba(27,111,234,.4)}
-
-/* FOOTER */
-.footer{background:var(--bg2);border-top:1px solid var(--border);padding:60px 0 32px}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 2fr;gap:48px;margin-bottom:48px}
-.f-logo{height:24px;width:auto;margin-bottom:14px}
-.f-tag{font-size:13px;color:var(--text);line-height:1.72;max-width:240px}
-.f-col h4{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:16px}
-.f-item{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--text);margin-bottom:9px}
-.f-item i{color:var(--blue);font-size:12px;width:14px;flex-shrink:0}
-.f-item a:hover{color:var(--blue)}
-.nl-desc{font-size:13px;color:var(--text);margin-bottom:12px;line-height:1.65}
-.nl-form{display:flex;gap:8px}
-.nl-input{flex:1;background:var(--bg3);border:1px solid var(--border);border-radius:7px;padding:9px 14px;font-size:13px;color:#fff;font-family:'Inter',sans-serif}
-.nl-input::placeholder{color:rgba(255,255,255,.28)}
-.nl-input:focus{outline:none;border-color:var(--blue)}
-.nl-btn{background:var(--blue);color:#fff;padding:9px 18px;border-radius:7px;font-size:13px;font-weight:600;cursor:pointer;border:none;transition:.2s;white-space:nowrap}
-.nl-btn:hover{background:var(--blue-lt)}
-.footer-bot{border-top:1px solid var(--border);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.footer-bot p{font-size:12px;color:rgba(255,255,255,.26)}
-
-/* NEWSLETTER SECTION */
-.section-newsletter{background:var(--bg2)}
-.nl-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.nl-bullets{display:flex;flex-direction:column;gap:12px}
-.nl-bullet{display:flex;align-items:flex-start;gap:12px;font-size:14px;color:var(--text2);line-height:1.5}
-.nl-bullet i{color:var(--blue);font-size:13px;margin-top:2px;flex-shrink:0}
-.nl-form-box{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px}
-.nl-inline-form{display:flex;gap:10px;margin-bottom:10px}
-.nl-big-input{flex:1;background:var(--bg);border:1px solid var(--border);border-radius:9px;padding:13px 16px;font-size:14px;color:#fff;font-family:'Inter',sans-serif;transition:.2s}
-.nl-big-input::placeholder{color:rgba(255,255,255,.28)}
-.nl-big-input:focus{outline:none;border-color:var(--blue)}
-.nl-big-btn{background:var(--blue);color:#fff;padding:13px 20px;border-radius:9px;font-size:14px;font-weight:600;font-family:'Inter',sans-serif;border:none;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:8px;transition:.2s}
-.nl-big-btn:hover{background:var(--blue-lt);transform:translateY(-1px)}
-.nl-fine{font-size:12px;color:var(--text)}
-@media(max-width:768px){.nl-grid{grid-template-columns:1fr;gap:32px}.nl-inline-form{flex-direction:column}}
-
-@media(max-width:1024px){
-  .problem-stats{grid-template-columns:repeat(2,1fr)}
-  .sol-grid,.kz-grid,.how-grid,.platform-grid{grid-template-columns:repeat(2,1fr)}
-  .contact-grid{grid-template-columns:1fr}
-  .footer-grid{grid-template-columns:repeat(2,1fr)}
-  .nav-links{display:none}
-  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(7,9,28,.98);padding:20px 32px;gap:18px;border-bottom:1px solid var(--border)}
-  .hamburger{display:flex}
-}
-@media(max-width:768px){
-  .section{padding:56px 0}
-  .hero-content{padding:120px 24px 72px}
-  .sol-grid,.kz-grid,.how-grid,.platform-grid{grid-template-columns:1fr}
-  .problem-stats{grid-template-columns:repeat(2,1fr)}
-  .form-row,.form-2col{grid-template-columns:1fr}
-  .footer-grid{grid-template-columns:1fr}
-  .callout-250{flex-direction:column;text-align:center;gap:16px}
-  .c250-div{width:60px;height:1px}
-  .cro-callout{flex-direction:column;gap:18px;padding:28px}
-}
-.prob-context-body{font-size:16px;color:var(--text2);line-height:1.82}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vantage Clinical Solutions | FDA-Aligned Clinical Trials in Kazakhstan</title>
+<meta name="description" content="FDA-aligned clinical trials in Kazakhstan with sovereign backing: Public-hospital sites, submissions and recruitment, at 20-30% of US cost.">
+<link rel="canonical" href="https://vantage-ct.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vantage Clinical Solutions">
+<meta property="og:title" content="Vantage Clinical Solutions: FDA-Aligned Clinical Trials in Kazakhstan at 20-30% of US Cost">
+<meta property="og:description" content="FDA-aligned clinical trials in Kazakhstan with sovereign backing: Public-hospital sites, submissions and recruitment, at 20-30% of US cost.">
+<meta property="og:url" content="https://vantage-ct.com/">
+<meta property="og:image" content="https://vantage-ct.com/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vantage Clinical Solutions: FDA-aligned clinical trials in Kazakhstan at 20-30% of US cost">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1230">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/adventor-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/adventor-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<noscript><style>.nav-toggle,.seg,.filters,.ff-count,.ff-prog,[data-next],[data-back],.ff-next{display:none}.ff-step:not(.on){display:block}@media (max-width:1360px){.menu{display:block}}.site-header.over{position:relative;background:var(--navy)}</style></noscript>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Vantage Clinical Solutions", "legalName": "Vantage Clinical Solutions FZCO", "url": "https://vantage-ct.com/", "logo": "https://vantage-ct.com/assets/img/logo-square.png", "email": "info@vantage-ct.com", "sameAs": ["https://www.linkedin.com/company/vantage-ct"], "description": "Democratizing Access, Speed, and Cost for Clinical Trials"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Vantage Clinical Solutions", "url": "https://vantage-ct.com/"}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header over">
+<div class="wrap hdr">
+<a class="brand" href="/" aria-label="Vantage Clinical Solutions home"><img class="ld" src="/assets/img/logo.png" alt="Vantage" width="112" height="28"><img class="lw" src="/assets/img/logo-white.png" alt="Vantage" width="112" height="28"></a>
+<nav class="nav" aria-label="Main"><a href="/why-kazakhstan/">Why Kazakhstan</a><a href="/how-it-works/">How It Works</a><a href="/cro-partners/">For CROs</a><a href="/first-in-human/"><span class="nw">First-in-Human</span></a><a href="/regulatory/">Regulatory</a><a href="/track-record/">Country Track Record</a><a href="/insights/">Insights</a><a href="/team/">Team</a></nav>
+<div class="hdr-end">
+<a class="btn btn-sm hdr-cta" href="/contact/">Start a Feasibility Assessment</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menu</span><span class="bars" aria-hidden="true"></span></button>
+</div>
+</div>
+<div class="menu" id="menu">
+<nav class="wrap" aria-label="Mobile"><a href="/why-kazakhstan/">Why Kazakhstan</a><a href="/how-it-works/">How It Works</a><a href="/cro-partners/">For CROs</a><a href="/first-in-human/"><span class="nw">First-in-Human</span></a><a href="/regulatory/">Regulatory</a><a href="/track-record/">Country Track Record</a><a href="/insights/">Insights</a><a href="/team/">Team</a><a href="/contact/">Contact</a></nav>
+<div class="wrap"><a class="btn btn-block" href="/contact/">Start a Feasibility Assessment</a></div>
+</div>
+</header>
 
-<!-- NAV -->
-<nav class="nav" id="mainNav">
-  <div class="nav-inner">
-    <a href="/" class="nav-logo"><img src="vantage-logo-white.png" alt="Vantage" /></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#problem" class="nav-lk">The Problem</a></li>
-      <li><a href="#solution" class="nav-lk">Our Solution</a></li>
-      <li><a href="#platform" class="nav-lk">Platform</a></li>
-      <li><a href="#compliance" class="nav-lk">Compliance</a></li>
-      <li><a href="#newsletter" class="nav-lk">Newsletter</a></li>
-      <li><a href="#contact" class="nav-lk nav-cta">Start Assessment</a></li>
-    </ul>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section class="hero" id="hero">
-  <div class="hero-video">
-    <iframe src="https://www.youtube-nocookie.com/embed/7YHxSfvtj-8?autoplay=1&mute=1&loop=1&playlist=7YHxSfvtj-8&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&disablekb=1&iv_load_policy=3" frameborder="0" allow="autoplay; encrypted-media"></iframe>
-  </div>
-  <div class="hero-content">
-    <div class="hero-pill"><i class="fas fa-certificate"></i> FDA · EMA · ICH-GCP Compliant</div>
-    <h1 class="hero-title">Democratizing Access, Speed, and Cost for Clinical Trials in <span>Kazakhstan</span></h1>
-    <p class="hero-desc">Sovereign-backed clinical trial infrastructure in Kazakhstan, built by biotech operators and investors. FDA-aligned protocols, 2-3x faster enrollment, and 20-30% of Western cost.</p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn btn-primary"><span>Start Feasibility Assessment</span><i class="fas fa-arrow-right"></i></a>
-      <a href="#solution" class="btn btn-ghost"><span>How It Works</span></a>
-    </div>
-    <div class="hero-stats">
-      <div class="hs"><div class="hs-num">250+</div><div class="hs-lbl">Trials in Kazakhstan</div></div>
-      <div class="hs"><div class="hs-num">70-80%</div><div class="hs-lbl">Cost Reduction</div></div>
-      <div class="hs"><div class="hs-num">2-3x</div><div class="hs-lbl">Faster Enrollment</div></div>
-      <div class="hs"><div class="hs-num">20M+</div><div class="hs-lbl">Patient Health Records</div></div>
-    </div>
-  </div>
-  <div class="hero-scroll">
-    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
-    <span>Scroll to explore</span>
-  </div>
+<main id="main">
+<div hidden data-old-anchors='{"contact":"/contact/","platform":"/how-it-works/","showcase":"/track-record/","compliance":"/insights/fda-data-from-kazakhstan/"}'></div>
+<section class="hero onphoto">
+<div class="bg"><img src="/assets/img/photos/hero-hospital-1400.webp" srcset="/assets/img/photos/hero-hospital-800.webp 800w, /assets/img/photos/hero-hospital-1400.webp 1400w, /assets/img/photos/hero-hospital-2400.webp 2400w" sizes="100vw" width="2400" height="1238" alt="" fetchpriority="high"></div>
+<div class="wrap hero-in">
+<p class="eyebrow">For Sponsors and CROs</p>
+<h1 class="h1"><span class="nw">FDA-Aligned</span> Clinical Trials in Kazakhstan at <span class="nw">20-30</span>% of US Cost</h1>
+<p class="lead">Vantage runs trials designed to meet the FDA’s conditions for foreign data, with sovereign backing at the highest levels of the Kazakhstan health system. We run the whole trial with our CRO partners, or add Kazakhstan sites to a program your CRO runs.</p>
+<div class="btns"><a class="btn" href="/contact/">Start a Feasibility Assessment</a><a class="btn btn-line" href="/how-it-works/">How It Works</a></div>
+<div class="hero-stats" role="list" aria-label="At a glance">
+<div role="listitem"><b class="acc"><span class="nw">3-5</span>&nbsp;mo</b><span>From regulatory submission to the first patient dosed, our estimate</span></div>
+<div role="listitem"><b>290+</b><span>Registered studies with sites in Kazakhstan, from all sponsors</span></div>
+<div role="listitem"><b>20M</b><span>Citizens’ health records in one national system</span></div>
+<div role="listitem"><b>First</b><span><span class="nw">JCI-accredited</span> academic medical center in Central Asia and the CIS, in Astana</span></div>
+</div>
+</div>
 </section>
 
-<!-- THE PROBLEM -->
-<section class="section section-problem" id="problem">
-  <div class="container">
-    <div class="sec-header">
-      <div class="sec-eye">The Problem</div>
-      <h2 class="sec-title">The Science Works, <span class="t-blue">The Math Doesn't</span></h2>
-      <p class="sec-sub">Capital concentration and escalating investor expectations prevent startups from funding the clinical trials needed to reach approval, regardless of scientific merit.</p>
-    </div>
-    <div class="problem-stats">
-      <div class="prob-stat">
-        <div class="prob-stat-num">82%</div>
-        <div class="prob-stat-lbl">of biotech capital held by just 11 mega-funds</div>
-      </div>
-      <div class="prob-stat">
-        <div class="prob-stat-num">$2B</div>
-        <div class="prob-stat-lbl">median FDA-approved drug cost. $30M is all most startups will ever raise</div>
-      </div>
-      <div class="prob-stat">
-        <div class="prob-stat-num">86%</div>
-        <div class="prob-stat-lbl">of capital goes to late-stage trials, starving Preclinical and Phase I</div>
-      </div>
-      <div class="prob-stat">
-        <div class="prob-stat-num">90%+</div>
-        <div class="prob-stat-lbl">of startups never raise enough to finish a clinical trial</div>
-      </div>
-    </div>
-    <div class="prob-context">
-      <p class="prob-context-body">82% of biotech capital is controlled by just 11 mega-funds. The median cost to reach FDA approval is $2 billion, yet most startups will never raise more than $30M. 86% of all capital flows to late-stage trials, leaving Preclinical and Phase I programs starved. The result: more than 90% of startups never raise enough to complete a clinical trial. Too many breakthrough therapies die not in the lab, but on a spreadsheet.</p>
-    </div>
-  </div>
+<div class="proof">
+<div class="wrap"><p>Kazakhstan’s record: Selected FDA approvals and label updates backed by global trials with sites there include Sunharbo (2026), Alecensa (2024), HeartMate 3 (2024) and Rinvoq (2019).</p><a class="tlink" href="/regulatory/#approvals">See the Evidence</a></div>
+</div>
+
+<section class="band" id="problem">
+<div class="wrap cols mid">
+<div class="c1">
+<p class="eyebrow">The Problem</p>
+<h2 class="h2s">The Science Works. The Math Doesn’t.</h2>
+<p>Even the largest drug companies now pay more to bring a new medicine to market. Clinical trials are where Kazakhstan changes the math.</p>
+</div>
+<div class="c2 stats sm n2">
+<div class="stat"><b>$2.67B</b><p>Average cost to take a new drug from discovery to launch at the top 20 biopharma companies in 2025</p></div>
+<div class="stat acc"><b>20%</b><p>Rise in that cost in a single year, from $2.23B in 2024</p></div>
+</div>
+</div>
 </section>
 
-<!-- THE SOLUTION -->
-<section class="section section-solution" id="solution">
-  <div class="container">
-    <div class="sec-header">
-      <div class="sec-eye">The Solution</div>
-      <h2 class="sec-title">Kazakhstan is <span class="t-blue">The Game Changer</span></h2>
-      <p class="sec-sub">Centralized healthcare data, government-owned hospitals, and structurally lower costs combine to make early-phase trials financially viable across every indication and phase.</p>
-    </div>
-    <div class="sol-grid">
-      <div class="sol-card">
-        <div class="sol-icon"><i class="fas fa-file-medical"></i></div>
-        <h3>FDA-Aligned by Design</h3>
-        <p>Kazakhstan's clinical trial legislation and protocols are modeled directly on FDA standards. Data accepted simultaneously by EMA, NMPA, and MHRA. One trial, global regulatory coverage.</p>
-      </div>
-      <div class="sol-card">
-        <div class="sol-icon"><i class="fas fa-bolt"></i></div>
-        <h3>2-3x Faster Start Up</h3>
-        <p>A centralized digital health database of 20 million citizens compresses patient identification from months to weeks. Site activation runs in a fraction of Western timelines.</p>
-      </div>
-      <div class="sol-card">
-        <div class="sol-icon"><i class="fas fa-dollar-sign"></i></div>
-        <h3>20-30% of the Cost</h3>
-        <p>Government-owned hospitals and structurally lower healthcare costs make early-phase trials financially viable across all indications and phases of development.</p>
-      </div>
-      <div class="sol-card">
-        <div class="sol-icon"><i class="fas fa-landmark"></i></div>
-        <h3>Full Sovereign Backing</h3>
-        <p>The government owns and operates the healthcare system and is actively investing in biopharma development. Institutional support no other jurisdiction provides.</p>
-      </div>
-    </div>
-    <div class="callout-250">
-      <div class="c250-num">250+</div>
-      <div class="c250-div"></div>
-      <div class="c250-txt">Completed and ongoing clinical trials in Kazakhstan already accepted by <strong>FDA, EMA, NMPA, and MHRA.</strong> Sponsors include Roche, Pfizer, Sanofi, Abbott, Eli Lilly, and Johnson &amp; Johnson. The world's leading biopharma companies are already here.</div>
-    </div>
-  </div>
+<section class="band alt" id="solution">
+<div class="wrap">
+<p class="eyebrow">How We Work With You</p>
+<h2 class="h2">We Run the Whole Trial, or Partner With Your CRO</h2>
+<p class="intro">Bring a study to Vantage with or without a CRO. Either way, one partner is accountable for sites, submissions and recruitment in Kazakhstan.</p>
+<div class="models">
+<div class="model feature">
+<span class="tag b">Full Trial</span>
+<h3>We Run Your Trial in Kazakhstan</h3>
+<p>Vantage oversees the whole study in country, including submissions, sites, recruitment and trial management, with its own CRO partners for monitoring and data management.</p>
+<ul><li><span class="nw">First-in-human</span> through Phase&nbsp;3</li><li>Regulatory and bioethics submissions</li><li><span class="nw">Public-hospital</span> sites and recruitment</li><li>Monitoring and data management through our CRO partners</li></ul>
+<div class="foot"><a class="tlink" href="/how-it-works/">How a Full Trial Works</a></div>
+</div>
+<div class="model">
+<span class="tag b">Site Partner</span>
+<h3>We Partner With Your CRO</h3>
+<p>Vantage provides the Kazakhstan sites for a study run by any CRO, yours included, from a <span class="nw">single-country</span> Phase&nbsp;1 to a multiregional Phase&nbsp;3. Execution stays with your CRO; we add the country.</p>
+<ul><li>Works with any CRO</li><li>Submissions, sites and recruitment in country</li><li><span class="nw">Single-country</span> studies or a share of a global program</li><li><span class="nw">Treatment-naive</span> patient populations</li></ul>
+<div class="foot"><a class="tlink" href="/cro-partners/">How We Work With CROs</a></div>
+</div>
+</div>
+<div class="film-box" id="film" style="margin-top:56px">
+<img src="/assets/img/photos/entrance-1400.webp" srcset="/assets/img/photos/entrance-600.webp 600w, /assets/img/photos/entrance-1000.webp 1000w, /assets/img/photos/entrance-1400.webp 1400w, /assets/img/photos/entrance-2000.webp 2000w" sizes="(max-width:1240px) 100vw, 1160px" width="2000" height="1331" alt="" loading="lazy">
+<a class="film-play" href="https://vimeo.com/1179783255" data-film="https://player.vimeo.com/video/1179783255?autoplay=1&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1"><span class="pb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg></span><strong>Watch: Inside a Public Hospital in Astana</strong></a>
+</div>
+</div>
 </section>
 
-<!-- BIG PHARMA / VIDEO -->
-<section class="section section-showcase" id="showcase">
-  <div class="container">
-    <div class="sec-header" style="text-align:center">
-      <div class="sec-eye" style="justify-content:center">See It In Action</div>
-      <h2 class="sec-title">Big pharma <span class="t-blue">trusts Kazakhstan.</span></h2>
-      <p class="sec-sub" style="margin:0 auto">With over 250 trials conducted to date, Kazakhstan has a decade-long track record with the world's leading pharmaceutical companies.</p>
-    </div>
-    <div class="pharma-wrap">
-      <div class="pharma-track">
-        <div class="pharma-item"><img src="novartis.png" alt="Novartis" /></div>
-        <div class="pharma-item"><img src="astrazeneca.png" alt="AstraZeneca" /></div>
-        <div class="pharma-item"><img src="pfizer.png" alt="Pfizer" /></div>
-        <div class="pharma-item"><img src="roche.png" alt="Roche" /></div>
-        <div class="pharma-item"><img src="johnson-johnson.png" alt="Johnson &amp; Johnson" /></div>
-        <div class="pharma-item"><img src="lilly.png" alt="Lilly" /></div>
-        <div class="pharma-item"><img src="sanofi.png" alt="Sanofi" /></div>
-        <div class="pharma-item"><img src="bayer.png" alt="Bayer" /></div>
-        <div class="pharma-item"><img src="boehringer-ingelheim.png" alt="Boehringer Ingelheim" /></div>
-        <div class="pharma-item"><img src="abbott.png" alt="Abbott" /></div>
-        <div class="pharma-item"><img src="abbvie.png" alt="AbbVie" /></div>
-        <div class="pharma-item"><img src="takeda.png" alt="Takeda" /></div>
-        <div class="pharma-item"><img src="astellas.png" alt="Astellas" /></div>
-        <div class="pharma-item"><img src="novartis.png" alt="Novartis" /></div>
-        <div class="pharma-item"><img src="astrazeneca.png" alt="AstraZeneca" /></div>
-        <div class="pharma-item"><img src="pfizer.png" alt="Pfizer" /></div>
-        <div class="pharma-item"><img src="roche.png" alt="Roche" /></div>
-        <div class="pharma-item"><img src="johnson-johnson.png" alt="Johnson &amp; Johnson" /></div>
-        <div class="pharma-item"><img src="lilly.png" alt="Lilly" /></div>
-        <div class="pharma-item"><img src="sanofi.png" alt="Sanofi" /></div>
-        <div class="pharma-item"><img src="bayer.png" alt="Bayer" /></div>
-        <div class="pharma-item"><img src="boehringer-ingelheim.png" alt="Boehringer Ingelheim" /></div>
-        <div class="pharma-item"><img src="abbott.png" alt="Abbott" /></div>
-        <div class="pharma-item"><img src="abbvie.png" alt="AbbVie" /></div>
-        <div class="pharma-item"><img src="takeda.png" alt="Takeda" /></div>
-        <div class="pharma-item"><img src="astellas.png" alt="Astellas" /></div>
-      </div>
-    </div>
-    <div class="video-wrap" id="videoWrap">
-      <div id="videoThumb" style="position:absolute;inset:0;z-index:2;cursor:pointer;display:flex;align-items:center;justify-content:center" onclick="loadVideo()">
-        <img src="https://vumbnail.com/1179783255.jpg" alt="Vantage Clinical" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75" />
-        <div style="position:relative;z-index:1;width:72px;height:72px;background:var(--blue);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(27,111,234,.5)">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
-        </div>
-      </div>
-      <iframe id="videoIframe" src="" style="position:absolute;inset:0;width:100%;height:100%;border:none;z-index:1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </div>
-  </div>
+<section class="band dark" id="government">
+<div class="wrap gov">
+<div class="gov-photo"><img src="/assets/img/photos/hospital-panorama-1000.webp" srcset="/assets/img/photos/hospital-panorama-600.webp 600w, /assets/img/photos/hospital-panorama-1000.webp 1000w, /assets/img/photos/hospital-panorama-1800.webp 1800w" sizes="(max-width:1080px) 100vw, 680px" width="1800" height="915" alt="A public hospital in Astana" loading="lazy"></div>
+<div>
+<p class="eyebrow">The Health System</p>
+<h2 class="h2s">Sovereign Backing at the Highest Levels of the Kazakhstan Health System</h2>
+<p>The state owns and operates the public health system where our trials run and is building a national biopharma sector. For sponsors, that means one coordinated route into public hospitals, whose clinicians find eligible patients in the national digital health system. Regulators review every application independently.</p>
+<ul class="gov-points">
+<li><b>One <span class="nw">Public-Hospital</span> Network</b><span>Sites are public hospitals in one <span class="nw">government-owned</span> network, in Astana, Almaty and regional centers.</span></li>
+<li><b>One National Health Record</b><span>Participating hospitals find eligible patients within one digital system covering 20&nbsp;million citizens.</span></li>
+<li><b>Legislation Built for Trials</b><span>A Vantage <span class="nw">co-founder</span> is one of the authors of Kazakhstan’s legislation on preclinical and clinical studies, drafted with FDA and EMA standards in mind.</span></li>
+</ul>
+<p class="gov-links"><a class="tlink" href="/compliance/">How We Work With Public Hospitals</a><a class="tlink" href="/team/">Meet the Team</a></p>
+</div>
+</div>
 </section>
 
-<!-- THE PLATFORM -->
-<section class="section section-platform" id="platform">
-  <div class="container">
-    <div class="sec-header">
-      <div class="sec-eye">The Platform</div>
-      <h2 class="sec-title">Vantage is the <span class="t-blue">Kazakhstan Layer</span></h2>
-      <p class="sec-sub">Vantage delivers the in-country platform: government integration, site access, accelerated recruitment, and regulatory navigation. Sponsors retain full flexibility on CRO selection.</p>
-    </div>
-    <div class="platform-grid">
-      <div class="platform-card">
-        <div class="platform-icon"><i class="fas fa-landmark"></i></div>
-        <h3>Government Integration</h3>
-        <p>Direct ministerial relationships and sovereign backing. Kazakhstan's clinical trial framework was co-authored by Vantage's leadership, providing structural advantages no external party can replicate.</p>
-      </div>
-      <div class="platform-card">
-        <div class="platform-icon"><i class="fas fa-hospital"></i></div>
-        <h3>Site &amp; PI Network</h3>
-        <p>Access to government-owned hospitals, JCI-accredited facilities, and a vetted network of Principal Investigators. Site contracting, qualification, and activation handled in-country.</p>
-      </div>
-      <div class="platform-card">
-        <div class="platform-icon"><i class="fas fa-users"></i></div>
-        <h3>Accelerated Recruitment</h3>
-        <p>A centralized digital health database covering 20 million citizens compresses patient identification and site selection from months to weeks. 2-3x faster enrollment versus Western sites.</p>
-      </div>
-      <div class="platform-card">
-        <div class="platform-icon"><i class="fas fa-file-medical"></i></div>
-        <h3>Regulatory Navigation</h3>
-        <p>Local approvals coordinated with the National Center for Drugs and Medical Devices Evaluation. FDA-aligned protocols built around ICH E6(R2) Good Clinical Practice from the ground up.</p>
-      </div>
-    </div>
-    <div class="cro-callout">
-      <div class="cro-callout-ico"><i class="fas fa-handshake"></i></div>
-      <div>
-        <h3>Compatible with Your CRO of Choice</h3>
-        <p>Vantage is CRO-agnostic. Sponsors can run trials through Vantage's platform with their existing CRO partner, or Vantage will coordinate with leading global CROs to manage execution, monitoring, data management, and regulatory compliance. Protocols and sponsor preferences stay intact.</p>
-      </div>
-    </div>
-  </div>
+<section class="band" id="compare">
+<div class="wrap cols mid">
+<div class="c1">
+<p class="eyebrow">How Kazakhstan Compares</p>
+<h2 class="h2s">The Lowest Cost of the 14 Countries We Compared</h2>
+<p style="margin-bottom:28px">The saving is structural, not a negotiated discount: <span class="nw">Public-hospital</span> sites do not add the facility margin a commercial site charges, and clinical labor costs less.</p>
+<a class="tlink" href="/why-kazakhstan/#compare">Compare All 14 Countries</a>
+</div>
+<figure class="fig c2">
+<figcaption><span class="fig-t">Total <span class="nw">In-Country</span> Cost, as a Share of US Cost</span><span class="fig-s" style="display:block;margin-bottom:24px">Directional ranges for the same protocol, CRO fees included, from Vantage’s December 2026 comparison of 14 countries</span></figcaption>
+<div class="rbars">
+<div class="rb kz"><span>Kazakhstan</span><div class="trk"><i style="left:20%;width:10%"></i></div><b><span class="nw">20-30</span>%</b></div>
+<div class="rb"><span>India</span><div class="trk"><i style="left:30%;width:15%"></i></div><b><span class="nw">30-45</span>%</b></div>
+<div class="rb"><span>Georgia</span><div class="trk"><i style="left:35%;width:15%"></i></div><b><span class="nw">35-50</span>%</b></div>
+<div class="rb"><span>Türkiye</span><div class="trk"><i style="left:40%;width:15%"></i></div><b><span class="nw">40-55</span>%</b></div>
+<div class="rb"><span>Poland</span><div class="trk"><i style="left:55%;width:15%"></i></div><b><span class="nw">55-70</span>%</b></div>
+<div class="rb"><span>United Kingdom</span><div class="trk"><i style="left:75%;width:10%"></i></div><b><span class="nw">75-85</span>%</b></div>
+<div class="rb"><span>Australia</span><div class="trk"><i style="left:75%;width:15%"></i></div><b><span class="nw">75-90</span>%</b></div>
+<div class="rb us"><span>United States</span><div class="trk"><i style="left:0;width:100%"></i></div><b>100%</b></div>
+</div>
+<p class="fig-s fig-note">Australia falls to <span class="nw">45-55</span>% after the R&amp;D tax offset an Australian sponsor entity can claim.</p>
+</figure>
+</div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="section section-how" id="how">
-  <div class="container">
-    <div class="sec-header">
-      <div class="sec-eye">The Process</div>
-      <h2 class="sec-title">How It Works</h2>
-      <p class="sec-sub">From protocol to approval. A fully integrated path to running your clinical trial in Kazakhstan.</p>
-    </div>
-    <div class="how-grid">
-      <div class="how-card">
-        <div class="how-step-num">Step 01</div>
-        <h3>You Bring the Science</h3>
-        <p>Share your clinical trial protocol and therapeutic objectives with the Vantage team.</p>
-      </div>
-      <div class="how-card">
-        <div class="how-step-num">Step 02</div>
-        <h3>We Evaluate and Plan</h3>
-        <p>Vantage assesses feasibility, regulatory pathway, and cost structure.</p>
-      </div>
-      <div class="how-card">
-        <div class="how-step-num">Step 03</div>
-        <h3>You Get a Full Proposal</h3>
-        <p>Costs, timelines, site recommendations, and regulatory pathway, all detailed.</p>
-      </div>
-      <div class="how-card">
-        <div class="how-step-num">Step 04</div>
-        <h3>Execute with Confidence</h3>
-        <p>Your FDA-aligned trial runs on Vantage infrastructure with your CRO of choice, yours or one of our global partners.</p>
-      </div>
-    </div>
-  </div>
+<section class="band dark" id="fda">
+<div class="wrap" id="compliance">
+<div class="head-row">
+<div><p class="eyebrow">Kazakhstan’s Regulatory Record</p><h2 class="h2s">Selected Approvals Backed by Trials With Sites in Kazakhstan</h2><p style="max-width:760px">The FDA keeps no acceptance rate by country: It judges each study on how it was run and whether it can validate the data.</p></div>
+<div class="btns"><a class="btn btn-white" href="/insights/fda-data-from-kazakhstan/">Read Our Memo on FDA Acceptance</a></div>
+</div>
+<div>
+<div class="evid">
+<article class="ev key"><p class="reg"><span>FDA Approval</span>Nov 2026</p><h3>Sunharbo (asundexian)</h3><p class="who">Bayer · Secondary stroke prevention</p><p class="trial"><b><span class="nw">OCEANIC-STROKE</span></b> (<a href="https://clinicaltrials.gov/study/NCT05686070" target="_blank" rel="noopener">NCT05686070</a>), with sites in Aktobe, Almaty and Astana</p></article>
+<article class="ev key"><p class="reg"><span>FDA Approval</span>Apr 2024</p><h3>Alecensa (alectinib)</h3><p class="who">Roche · Adjuvant <span class="nw">ALK-positive</span> lung cancer</p><p class="trial"><b>ALINA</b> (<a href="https://clinicaltrials.gov/study/NCT03456076" target="_blank" rel="noopener">NCT03456076</a>), with a site in Almaty</p></article>
+<article class="ev key"><p class="reg"><span>FDA Approval</span>Aug 2019</p><h3>Rinvoq (upadacitinib)</h3><p class="who">AbbVie · Rheumatoid arthritis</p><p class="trial"><b><span class="nw">SELECT-COMPARE</span></b> (<a href="https://clinicaltrials.gov/study/NCT02629159" target="_blank" rel="noopener">NCT02629159</a>) and <b><span class="nw">SELECT-EARLY</span></b> (<a href="https://clinicaltrials.gov/study/NCT02706873" target="_blank" rel="noopener">NCT02706873</a>), with sites across Kazakhstan</p></article>
+</div>
+</div>
+
+<div class="ev-more"><p>More than 290 registered studies list a site in Kazakhstan, and 62 were open or active in December 2026, among them Phase&nbsp;3 trials from Boehringer Ingelheim, Bayer, AbbVie and Roche.</p><p><a class="tlink" href="/regulatory/#approvals">See More Approvals</a><a class="tlink" href="/track-record/">See Kazakhstan’s Track Record</a></p></div>
+</div>
 </section>
 
-<!-- COMPLIANCE -->
-<section class="section section-fda" id="compliance">
-  <div class="container">
-    <div class="sec-header">
-      <div class="sec-eye">Regulatory Compliance</div>
-      <h2 class="sec-title">Does the FDA Accept Data<br/>from <span class="t-blue">Kazakhstan?</span></h2>
-    </div>
-    <div class="fda-hero">
-      <div class="fda-q">The question we hear</div>
-      <h3 class="fda-headline">Yes, it does. The answer is not that simple.</h3>
-      <p class="fda-sub">The FDA does not evaluate clinical data by country of origin.</p>
-      <p class="fda-body">The FDA reviews integrated datasets submitted in an NDA or BLA. It evaluates them against GCP compliance, data integrity, and inspection access. Kazakhstan satisfies all three under its existing regulatory framework. Major pharmaceutical sponsors including Roche, Pfizer, Sanofi, Eli Lilly, and Johnson &amp; Johnson have already conducted registered trials there. Multiple FDA-approved drugs had pivotal or supportive trial sites in Kazakhstan, including Vonjo, Keytruda, Rinvoq, Alecensa, and Tecentriq. The infrastructure is validated. The question is execution quality, not geography. That is where Vantage and its CRO partners deliver.</p>
-      <a href="https://docsend.com/v/sfyp8/vantage-fda-kz" target="_blank" class="fda-link"><i class="fas fa-file-alt"></i> Read the Full Analysis</a>
-    </div>
-  </div>
+<section class="band" id="insights">
+<div class="wrap">
+<div class="head-row">
+<div><p class="eyebrow">Insights</p><h2 class="h2s">FDA Acceptance, Country Costs and <span class="nw">First-in-Human</span> Pathways</h2></div>
+<a class="tlink" href="/insights/">All Insights</a>
+</div>
+<div class="icards">
+<a class="ic" href="/insights/fda-data-from-kazakhstan/"><div class="ic-top">21&nbsp;CFR&nbsp;312.120</div><div class="ic-b"><div class="ic-k">Our Regulatory Memo</div><div class="ic-h">Does the FDA Accept Data From Kazakhstan?</div><div class="ic-d">What the regulation requires and the approvals that trials with sites in Kazakhstan have supported.</div><div class="ic-more">Read the Memo</div></div></a>
+<a class="ic" href="/why-kazakhstan/#compare"><div class="ic-top">14 Countries</div><div class="ic-b"><div class="ic-k">Country Comparison</div><div class="ic-h">How Kazakhstan Compares on Cost and Speed</div><div class="ic-d">Cost, time to first patient and what each country requires of a foreign sponsor.</div><div class="ic-more">Compare the Countries</div></div></a>
+<a class="ic" href="/first-in-human/#pathways"><div class="ic-top">2 Pathways</div><div class="ic-b"><div class="ic-k"><span class="nw">First-in-Human</span> Pathways</div><div class="ic-h">Proof of Concept or <span class="nw">FDA-Aligned</span> Phase&nbsp;1?</div><div class="ic-d">Two pathways, what each requires and when to choose which.</div><div class="ic-more">See the Pathways</div></div></a>
+</div>
+
+<div id="newsletter"><form class="nl" action="https://subscribepage.io/lGFJzt" method="get" target="_blank" rel="noopener" data-newsletter>
+<div class="nl-t"><b>The Vantage Brief</b><span>Regulatory updates, trial insights and Vantage news, by email.</span></div>
+<div class="fld"><label for="nl-email">Email address</label><input id="nl-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
+<button type="submit" class="btn btn-navy">Subscribe<span class="sr"> (opens our <span class="nw">sign-up</span> page in a new tab)</span></button>
+<p class="nl-status" role="status" aria-live="polite"></p>
+<p class="nl-alt">Subscribe opens our <span class="nw">sign-up</span> page with your email filled in, and you can unsubscribe at any time. You can also <a href="https://www.linkedin.com/company/vantage-ct" target="_blank" rel="noopener">follow Vantage on LinkedIn<span class="sr"> (opens LinkedIn)</span></a>.</p>
+</form>
+</div>
+</div>
 </section>
 
-<!-- NEWSLETTER -->
-<section class="section section-newsletter" id="newsletter">
-  <div class="container">
-    <div class="nl-grid">
-      <div class="nl-left">
-        <div class="sec-eye">Newsletter</div>
-        <h2 class="sec-title" style="margin-bottom:12px">The <span class="t-blue">Vantage Brief</span></h2>
-        <p style="font-size:15px;color:var(--text);line-height:1.72;margin-bottom:24px">Monthly intelligence for biotech operators and investors: regulatory updates, trial insights, and Vantage news. Never spam.</p>
-        <div class="nl-bullets">
-          <div class="nl-bullet"><i class="fas fa-check-circle"></i><span>FDA and EMA regulatory updates affecting early-stage trials</span></div>
-          <div class="nl-bullet"><i class="fas fa-check-circle"></i><span>Kazakhstan clinical infrastructure developments</span></div>
-          <div class="nl-bullet"><i class="fas fa-check-circle"></i><span>CRO and industry partnership news</span></div>
-          <div class="nl-bullet"><i class="fas fa-check-circle"></i><span>Drug approvals and trial results from Kazakhstan sites</span></div>
-        </div>
-      </div>
-      <div class="nl-right">
-        <div class="nl-form-box">
-          <p style="font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:16px">Subscribe to The Vantage Brief</p>
-          <div class="nl-inline-form">
-            <input class="nl-big-input" id="nlEmailInput" type="email" placeholder="Your email address" />
-            <button class="nl-big-btn" onclick="subscribeNewsletter(event)">Subscribe <i class="fas fa-arrow-right"></i></button>
-          </div>
-          <p class="nl-fine">We respect your inbox. Unsubscribe anytime.</p>
-        </div>
-      </div>
-    </div>
-  </div>
+<div id="contact"><section class="band cta-band" aria-label="Get started">
+<div class="bg"><img src="/assets/img/photos/facade-1000.webp" srcset="/assets/img/photos/facade-600.webp 600w, /assets/img/photos/facade-1000.webp 1000w, /assets/img/photos/facade-2000.webp 2000w" sizes="100vw" width="2000" height="1331" alt="" loading="lazy"></div>
+<div class="wrap cta-in">
+<div><h2>Ready to Change the Math?</h2><p>Tell us about your study, and we will come back with a feasibility assessment, the regulatory pathway, timelines, site recommendations and a full cost proposal.</p></div>
+<div class="btns"><a class="btn btn-white" href="/contact/">Start a Feasibility Assessment</a><a class="btn btn-line" href="mailto:info@vantage-ct.com">Email <span class="nw">info@vantage-ct.com</span></a></div>
+</div>
 </section>
+</div>
 
-<!-- CONTACT -->
-<section class="section section-contact" id="contact">
-  <div class="container">
-    <div class="contact-grid">
-      <div>
-        <div class="sec-eye">Get Started</div>
-        <h2 class="contact-lede">Ready to Change the Math<br/>on Your <span class="t-gold">Next Trial?</span></h2>
-        <p class="contact-desc">Share your clinical trial protocol and therapeutic objectives with the Vantage team. We will evaluate feasibility, regulatory pathway, and cost structure, and return a full proposal with costs, timelines, and site recommendations.</p>
-        <div class="c-details">
-          <div class="c-item"><i class="fas fa-envelope"></i><a href="mailto:info@vantage-ct.com">info@vantage-ct.com</a></div>
-          <div class="c-item"><i class="fas fa-map-marker-alt"></i><span>NYC, USA</span></div>
-          <div class="c-item"><i class="fas fa-map-marker-alt"></i><span>Dubai, UAE</span></div>
-          <div class="c-item"><i class="fas fa-map-marker-alt"></i><span>Astana, Kazakhstan</span></div>
-        </div>
-      </div>
-      <div class="form-box">
-        <h3 class="form-ttl">Feasibility Assessment</h3>
-        <form id="contactForm" action="https://formspree.io/f/xqegdrkr" method="POST">
-          <div class="form-row">
-            <div class="fg"><input type="text" name="name" placeholder="Your Name" required /></div>
-            <div class="fg"><input type="email" name="email" placeholder="Email Address" required /></div>
-          </div>
-          <div class="fg"><input type="text" name="company" placeholder="Company / Organization" /></div>
-          <div class="form-2col">
-            <div class="fg" style="position:relative">
-              <select name="trial_type" required><option value="" disabled selected>Type of Trial</option><option>FIH / POC</option><option>Phase 1</option><option>Phase 2</option><option>Phase 3</option></select>
-              <span class="fg-arr"><i class="fas fa-chevron-down"></i></span>
-            </div>
-            <div class="fg" style="position:relative">
-              <select name="indication" required><option value="" disabled selected>Indication</option><option>Oncology</option><option>Neurology</option><option>Metabolic</option><option>Cardiovascular</option><option>Other</option></select>
-              <span class="fg-arr"><i class="fas fa-chevron-down"></i></span>
-            </div>
-            <div class="fg" style="position:relative">
-              <select name="participants" required><option value="" disabled selected>Participants</option><option>10 to 25</option><option>25 to 50</option><option>50 to 100</option><option>100+</option></select>
-              <span class="fg-arr"><i class="fas fa-chevron-down"></i></span>
-            </div>
-            <div class="fg" style="position:relative">
-              <select name="timeline" required><option value="" disabled selected>When to Start</option><option>Today</option><option>Within 3 Months</option><option>Within 6 Months</option><option>Within a Year</option></select>
-              <span class="fg-arr"><i class="fas fa-chevron-down"></i></span>
-            </div>
-          </div>
-          <button type="submit" class="btn-submit"><span>Submit Your Feasibility Assessment</span><i class="fas fa-arrow-right"></i></button>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <img src="vantage-logo-white.png" alt="Vantage Clinical" class="f-logo" />
-        <p class="f-tag">Sovereign-backed clinical trial infrastructure in Kazakhstan. FDA-aligned protocols, 2-3x faster enrollment, 20-30% of Western cost.</p>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <div class="f-item"><i class="fas fa-envelope"></i><a href="mailto:info@vantage-ct.com">info@vantage-ct.com</a></div>
-        <div class="f-item"><i class="fab fa-linkedin"></i><a href="https://www.linkedin.com/company/vantage-ct" target="_blank">LinkedIn</a></div>
-      </div>
-      <div>
-        <h4>Locations</h4>
-        <div class="f-item"><i class="fas fa-map-marker-alt"></i><span>NYC, USA</span></div>
-        <div class="f-item"><i class="fas fa-map-marker-alt"></i><span>Dubai, UAE</span></div>
-        <div class="f-item"><i class="fas fa-map-marker-alt"></i><span>Astana, Kazakhstan</span></div>
-      </div>
-      <div>
-        <h4>Newsletter</h4>
-        <p class="nl-desc">Regulatory updates, Kazakhstan trial insights, and Vantage news. <a href="#newsletter" onclick="setTimeout(()=>{var el=document.getElementById('nlEmailInput');if(el){el.focus();}},400);return true;" style="color:var(--blue);font-weight:600">Subscribe</a></p>
-      </div>
-    </div>
-    <div class="footer-bot">
-      <p>&copy; 2026 Vantage Clinical Trials. All rights reserved.</p>
-      <p>Standardized to FDA / EMA / ICH-GCP Requirements</p>
-    </div>
-  </div>
+</main>
+<footer class="site-footer">
+<div class="wrap fgrid">
+<div class="fbrand"><img src="/assets/img/logo-white.png" alt="Vantage" width="104" height="26" loading="lazy"><p>Democratizing Access, Speed, and Cost for Clinical Trials</p><p class="fwide">Beyond trials, Vantage is working with partners to bring medicines to Kazakhstan and the region, from registration and distribution to planned local manufacturing.</p><a class="tlink" href="/insights/#newsletter">Get The Vantage Brief</a></div>
+<div><h2 class="fh">Platform</h2><ul><li><a href="/why-kazakhstan/">Why Kazakhstan</a></li><li><a href="/how-it-works/">How It Works</a></li><li><a href="/cro-partners/">For CROs</a></li><li><a href="/first-in-human/"><span class="nw">First-in-Human</span></a></li><li><a href="/regulatory/">Regulatory and FDA</a></li><li><a href="/track-record/">Kazakhstan’s Track Record</a></li></ul></div>
+<div><h2 class="fh">Company</h2><ul><li><a href="/team/">Team</a></li><li><a href="/insights/">Insights</a></li><li><a href="/contact/">Contact</a></li><li><a href="/sources/">Sources and Notes</a></li><li><a href="/privacy/">Privacy Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/compliance/">Compliance</a></li></ul></div>
+<div><h2 class="fh">Where We Work</h2><ul><li>New York</li><li>Dubai</li><li>Astana</li><li><a href="mailto:info@vantage-ct.com"><span class="nw">info@vantage-ct.com</span></a></li><li><a href="https://www.linkedin.com/company/vantage-ct" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+</div>
+<div class="wrap legal"><div class="legal-in"><span>© 2026 Vantage Clinical Solutions FZCO, Dubai, and Vantage Clinical Solutions Ltd., Astana International Financial Centre.</span><span>Vantage is not affiliated with or endorsed by the FDA or the EMA. Kazakhstan’s national expert body, bioethics commissions and Ministry of Healthcare decide every application independently. This site is general information, not legal or regulatory advice. Cost and timeline figures are directional; Vantage confirms them for each protocol during scoping. Product and company names belong to their owners.</span></div></div>
 </footer>
 
-<script>
-window.addEventListener('scroll',()=>{
-  document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>50);
-},{passive:true});
-
-document.getElementById('hamburger').addEventListener('click',function(){
-  document.getElementById('navLinks').classList.toggle('open');
-});
-document.querySelectorAll('.nav-lk').forEach(l=>l.addEventListener('click',()=>{
-  document.getElementById('navLinks').classList.remove('open');
-}));
-
-document.getElementById('contactForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  const btn=this.querySelector('.btn-submit');
-  const form=this;
-  btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> <span>Sending...</span>';
-  btn.disabled=true;
-  fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
-    .then(r=>{
-      if(r.ok){
-        btn.innerHTML='<i class="fas fa-check"></i> <span>Thank you. We will be in touch shortly.</span>';
-        btn.style.background='#16a34a';
-        setTimeout(()=>{
-          btn.innerHTML='<span>Submit Your Feasibility Assessment</span><i class="fas fa-arrow-right"></i>';
-          btn.style.background='';
-          btn.disabled=false;
-          form.reset();
-        },4000);
-      } else {
-        btn.innerHTML='<span>Something went wrong. Email us directly.</span>';
-        btn.style.background='#dc2626';
-        btn.disabled=false;
-      }
-    })
-    .catch(()=>{
-      btn.innerHTML='<span>Something went wrong. Email us directly.</span>';
-      btn.style.background='#dc2626';
-      btn.disabled=false;
-    });
-});
-
-function subscribeNewsletter(e){
-  e.preventDefault();
-  const email=document.getElementById('nlEmailInput').value.trim();
-  const url='https://subscribepage.io/lGFJzt'+(email&&email.includes('@')?'?email='+encodeURIComponent(email):'');
-  window.open(url,'_blank');
-}
-
-function loadVideo(){
-  document.getElementById('videoThumb').style.display='none';
-  document.getElementById('videoIframe').src='https://player.vimeo.com/video/1179783255?autoplay=1&title=0&byline=0&portrait=0';
-}
-</script>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
