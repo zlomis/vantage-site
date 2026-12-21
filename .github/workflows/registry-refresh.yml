@@ -1,0 +1,93 @@
+name: Refresh ClinicalTrials.gov figures
+
+# Monthly: Re-reads ClinicalTrials.gov, rewrites src/data/registry.json on the source branch, rebuilds the
+# site from that branch and publishes it here. If the new figures fail a check, nothing changes and an issue opens.
+on:
+  schedule:
+    - cron: '23 14 1 * *'  # the 1st of each month, 14:23 UTC (9:23 AM in New York)
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish to the live site (unchecked: push the result to the registry-preview branch only)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  issues: write
+
+concurrency:
+  group: registry-refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
+    steps:
+      - name: Check out the live site
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: live
+
+      - name: Check out the build source
+        uses: actions/checkout@v4
+        with:
+          ref: source
+          path: source
+
+      - name: Refresh the registry figures
+        run: python3 source/scripts/registry_refresh.py
+
+      - name: Build the site
+        run: python3 source/src/build.py prod
+
+      - name: Check the build
+        run: python3 source/scripts/check_static.py site
+
+      - name: Copy the build into the live site
+        run: python3 source/scripts/publish_sync.py source/site live
+
+      - name: Publish
+        if: env.PUBLISH == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          DATE=$(python3 -c "import json; print(json.load(open('source/src/data/registry.json'))['checked'])")
+          git -C source add src/data/registry.json
+          git -C source diff --cached --quiet || git -C source commit -q -m "Registry figures as of $DATE"
+          git -C source push -q origin HEAD:source
+          git -C live add -A
+          if git -C live diff --cached --quiet; then echo "The live site is already up to date."; exit 0; fi
+          git -C live commit -q -m "Refresh ClinicalTrials.gov figures as of $DATE"
+          git -C live push -q origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo "The push starts the Pages build."
+
+      - name: Push a preview instead
+        if: env.PUBLISH != 'true'
+        run: |
+          set -e
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p live/.registry && cp source/src/data/registry.json live/.registry/
+          git -C live checkout -q -b registry-preview
+          git -C live add -A
+          git -C live commit -q --allow-empty -m "Preview of the registry refresh"
+          git -C live push -q -f origin registry-preview
+
+      - name: Open an issue if the refresh failed
+        if: failure() && env.PUBLISH == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Monthly ClinicalTrials.gov refresh needs a look"
+          BODY="The monthly refresh of the ClinicalTrials.gov figures on vantage-ct.com stopped, so the live site was left as it was. Details: $RUN_URL. To try again: Actions, Refresh ClinicalTrials.gov figures, Run workflow."
+          N=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$N" ]; then gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body "$BODY"; else gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY"; fi
