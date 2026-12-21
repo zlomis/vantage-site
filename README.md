@@ -11,6 +11,7 @@ The live site, https://vantage-ct.com, is served by GitHub Pages from the `main`
 - `src/data/curation.json`: Hand-kept choices for those figures: the 12 companies, therapeutic areas, short study titles and map positions.
 - `src/build.py`, `src/registry.py`: The build. Pages use `{{REG:name}}` for registry figures, `{{L:page}}` for links and `{{A:file}}` for assets.
 - `scripts/`: Checks and the registry refresh.
+- `materials/`: PDFs made from site pages for use elsewhere, such as the FDA memo for the data room (printed with `scripts/memo_pdf.py`).
 
 ## Building and publishing
 
