@@ -1,0 +1,1178 @@
+{
+ "checked": "2026-12-21",
+ "all": {
+  "total": 295,
+  "interventional": 180,
+  "open": 62
+ },
+ "studies": [
+  {
+   "nct": "NCT00410306",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "IPASS Nebido",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00489190",
+   "company": "Sanofi",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE4"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00696813",
+   "company": "Johnson & Johnson",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "PILAR",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Petropavlovsc",
+    "Shymkent",
+    "Taldykorgan"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00812175",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "GIDEON",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00846911",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00874926",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00882453",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "BEGIN",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00883662",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00987792",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01061567",
+   "company": "Boehringer Ingelheim",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01095081",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "GARDIAN",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01106118",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "REVITALISE",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01144728",
+   "company": "Sanofi",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE4"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "AMIT KZ",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01254279",
+   "company": "Sanofi",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01282203",
+   "company": "AbbVie",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "SEVOPROTECTION",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Kokshetau",
+    "Kostanay",
+    "Kyzylorda",
+    "Oral",
+    "Semey",
+    "Shymkent",
+    "Zhezqazghan"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01335373",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01491100",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "CogniPlus",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01582854",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "ARTEMIDA",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01595724",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "DIVA",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01638000",
+   "company": "Astellas",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "BEYOND",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01711216",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01732692",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Alma-Ata"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01774786",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "JACOB",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01800006",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "XANTUS-EL",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01926912",
+   "company": "Johnson & Johnson",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "HOSPIPalm",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Kyzylorda",
+    "Oskemen",
+    "Taraz"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01933945",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "OPTIMIS",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02010216",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE4"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Oskemen",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02115269",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "PRESTO",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Kostanay",
+    "Semey",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02170363",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "NA"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "HM3 CE Mark",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": true
+  },
+  {
+   "nct": "NCT02194166",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "ESCAPE",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02210819",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "XALIA LEA",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02497950",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "ELEVATE™",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": true
+  },
+  {
+   "nct": "NCT02629159",
+   "company": "AbbVie",
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "SELECT-COMPARE",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana",
+    "Karaganda",
+    "Semey",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02637050",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "EMEA CTEPH",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02675426",
+   "company": "AbbVie",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "SELECT-NEXT",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02706873",
+   "company": "AbbVie",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "SELECT-EARLY",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana",
+    "Karaganda",
+    "Semey",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02756819",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Semey"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02832544",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "INVICTUS-VKA",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03022461",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "HM3 CE LTFU",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": true
+  },
+  {
+   "nct": "NCT03191786",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "IPSOS",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03222167",
+   "company": "MSD",
+   "overall": "UNKNOWN",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03371017",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "IMpassion132",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03446495",
+   "company": "Johnson & Johnson",
+   "overall": "UNKNOWN",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "Renaissance",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Kyzylorda",
+    "Oral",
+    "Oskemen",
+    "Petropavl",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03456076",
+   "company": "Roche",
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03469349",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "APOLLO",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03532932",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "INTENT",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03549754",
+   "company": "AstraZeneca",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "iCaReMe",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Aktobe",
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT04069156",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "NA"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": true
+  },
+  {
+   "nct": "NCT04249297",
+   "company": "Abbott",
+   "overall": "UNKNOWN",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "IRIS",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT04338321",
+   "company": "Johnson & Johnson",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "ESCAPE-TRD",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Nur-Sultan",
+    "Oskemen"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT05062044",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT05587296",
+   "company": "Bayer",
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "OASIS-4",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT05642325",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "Sandcat",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT05686070",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "OCEANIC-STROKE",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06077864",
+   "company": "Boehringer Ingelheim",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06226883",
+   "company": "Eli Lilly",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "COMPLETED",
+    "RECRUITING"
+   ],
+   "phases": [
+    "PHASE2"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "GARNET",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06314282",
+   "company": "AstraZeneca",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "ACTIVE_NOT_RECRUITING",
+    "WITHDRAWN"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "INTERSTELLAR",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Pavlodar",
+    "Semey",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06632444",
+   "company": "Boehringer Ingelheim",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06632457",
+   "company": "Boehringer Ingelheim",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06744335",
+   "company": "AstraZeneca",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "D1843R00359",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Esik",
+    "Karaganda",
+    "Kostanay",
+    "Semey",
+    "Shymkent",
+    "Stepnogorsk",
+    "Temirlanovka",
+    "Turkestan",
+    "Uzynaghash"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06872892",
+   "company": "Boehringer Ingelheim",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "ACTIVE_NOT_RECRUITING"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana",
+    "Karaganda"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06899633",
+   "company": "AstraZeneca",
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Pavlodar",
+    "Semey",
+    "Shymkent",
+    "Taldykorgan",
+    "Taraz"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT07361302",
+   "company": "Boehringer Ingelheim",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "NOT_YET_RECRUITING"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "TENACITY",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT07593196",
+   "company": "AstraZeneca",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "NOT_YET_RECRUITING",
+    "RECRUITING"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Oral",
+    "Petropavl",
+    "Semey",
+    "Shymkent",
+    "Taraz"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT07868107",
+   "company": "Takeda",
+   "overall": "NOT_YET_RECRUITING",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT07915219",
+   "company": "Boehringer Ingelheim",
+   "overall": "NOT_YET_RECRUITING",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "",
+   "conditions": [],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+<section class="hero page-hero plain onphoto">
+<div class="wrap hero-in">
+<p class="eyebrow">Track Record</p>
+<h1 class="h1">Kazakhstan's Track Record in Clinical Research</h1>
+<p class="lead">On ClinicalTrials.gov, {{REG:total}} registered studies list a site in Kazakhstan, and {{REG:open}} were open or active on {{REG:date}}. This page looks at the {{REG:majors}} from {{REG:companies}} major pharma and medtech companies, completed and ongoing, across cardiometabolic disease, oncology, neurology, immunology and women's health.</p>
+<div class="btns"><a class="btn" href="{{L:contact}}">Start a Feasibility Assessment</a></div>
+<div class="hero-stats" role="list" aria-label="At a glance">
+<div role="listitem"><b class="acc">{{REG:total}}</b><span>Registered studies with sites in Kazakhstan, all sponsors</span></div>
+<div role="listitem"><b>{{REG:open}}</b><span>Of those open or active in {{REG:month}}</span></div>
+<div role="listitem"><b>{{REG:majors}}</b><span>Studies from {{REG:companies}} major pharma and medtech companies</span></div>
+<div role="listitem"><b>{{REG:majors_open}}</b><span>Of those open or active in {{REG:month}}</span></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<p class="eyebrow">Cities and Sponsors</p>
+<h2 class="h2s" style="margin-bottom:40px">From Almaty and Astana to Regional Centers</h2>
+<div class="cols mid">
+<div class="c2"><figure class="map reveal">
+<div class="map-in">
+<img src="{{A:img/kazakhstan-map.svg}}" alt="Map of Kazakhstan marking the cities where major pharma and medtech studies have run" width="1012" height="570" loading="lazy">
+{{REG:map_dots}}
+</div>
+<figcaption>Some of the cities named as sites in the {{REG:majors}} studies<span class="sr">: {{REG:map_list}}</span></figcaption>
+</figure>
+</div>
+<div class="c1"><div>
+<h3 class="bars-t">Studies With a Site in Kazakhstan, by Sponsor or Collaborator</h3>
+<div class="sbars" role="list">
+{{REG:sponsor_bars}}
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap cols">
+<div class="c1 stick" style="flex-basis:440px">
+<p class="eyebrow">Therapeutic Areas</p>
+<h2 class="h2s">{{REG:areas_n}} Therapeutic Areas</h2>
+<p>{{REG:area_text}}</p>
+</div>
+<div class="c2">
+<h3 class="bars-t">Studies With a Site in Kazakhstan, by Therapeutic Area</h3>
+<div class="sbars wide" role="list">
+{{REG:area_bars}}
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="open-studies">
+<div class="wrap">
+<p class="eyebrow">Open and Active Studies</p>
+<h2 class="h2s">{{REG:open_h2}}</h2>
+<p class="intro">These are the major companies' studies that were open or active on {{REG:date}}; across all sponsors, {{REG:open}} studies with a site in Kazakhstan were open or active that day (<a href="https://clinicaltrials.gov/search?country=Kazakhstan&amp;aggFilters=status:not%20rec%20act%20enr" target="_blank" rel="noopener">see the live list on ClinicalTrials.gov</a>). Filter by status, sponsor or city; each study links to its record. The status shown is for each study's sites in Kazakhstan, from its registry record, so it can differ from the study's status worldwide.</p>
+<div data-filters>
+<div class="filters">
+<span class="flabel" id="st-l">Status in Kazakhstan</span>
+<div role="group" aria-labelledby="st-l" style="display:flex;flex-wrap:wrap;gap:10px">
+{{REG:open_pills}}
+</div>
+<div class="fld"><label for="f-sponsor">Sponsor</label><select id="f-sponsor" data-key="sponsor"><option value="">All sponsors</option>{{REG:open_sponsor_opts}}</select></div>
+<div class="fld"><label for="f-city">City</label><select id="f-city" data-key="city"><option value="">All cities</option>{{REG:open_city_opts}}</select></div>
+<button type="button" class="reset" data-reset hidden>Clear Filters</button>
+<span class="count" data-count aria-live="polite">{{REG:showing}}</span>
+</div>
+<ul class="slist">
+{{REG:open_rows}}
+</ul>
+<p class="empty" data-empty hidden>No studies match these filters.</p>
+</div>
+
+<p class="more">Trials with sites in Kazakhstan have also supported FDA approvals and label updates, including Sunharbo, Alecensa, HeartMate 3 and Rinvoq. <a class="tlink" href="{{L:regulatory#approvals}}">See the Approvals</a></p>
+</div>
+</section>
+
+
+<section class="band cta-band" aria-label="Get started">
+<div class="bg"><img src="{{A:img/photos/entrance-1000.webp}}" srcset="{{A:img/photos/entrance-600.webp}} 600w, {{A:img/photos/entrance-1000.webp}} 1000w, {{A:img/photos/entrance-2000.webp}} 2000w" sizes="100vw" width="2000" height="1331" alt="" loading="lazy"></div>
+<div class="wrap cta-in">
+<div><h2>Ready to Change the Math?</h2><p>Tell us about your study, and we will come back with a feasibility assessment, the regulatory pathway, timelines, site recommendations and a full cost proposal.</p></div>
+<div class="btns"><a class="btn btn-white" href="{{L:contact}}">Start a Feasibility Assessment</a><a class="btn btn-line" href="mailto:info@vantage-ct.com">Email <span class="nw">info@vantage-ct.com</span></a></div>
+</div>
+</section>
+
+

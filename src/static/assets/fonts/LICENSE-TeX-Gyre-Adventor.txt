@@ -1,0 +1,4 @@
+TeX Gyre Adventor (files adventor-regular.woff2 and adventor-bold.woff2, Latin subsets)
+Copyright 2006-2009 B. Jackowski and J. M. Nowacki (on behalf of TeX users groups).
+Released under the GUST Font License: https://www.gust.org.pl/projects/e-foundry/licenses
+Used on this site as a stand-in for Century Gothic where Century Gothic is not installed.

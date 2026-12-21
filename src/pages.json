@@ -1,0 +1,101 @@
+{
+ "home": {
+  "slug": "",
+  "over": true,
+  "hot": true
+ },
+ "why-kazakhstan": {
+  "slug": "why-kazakhstan",
+  "over": true,
+  "hot": false
+ },
+ "how-it-works": {
+  "slug": "how-it-works",
+  "over": true,
+  "hot": false
+ },
+ "cro-partners": {
+  "slug": "cro-partners",
+  "over": true,
+  "hot": false
+ },
+ "first-in-human": {
+  "slug": "first-in-human",
+  "over": true,
+  "hot": false
+ },
+ "regulatory": {
+  "slug": "regulatory",
+  "over": true,
+  "hot": false
+ },
+ "track-record": {
+  "slug": "track-record",
+  "over": true,
+  "hot": true
+ },
+ "insights": {
+  "slug": "insights",
+  "over": true,
+  "hot": true
+ },
+ "insights__fda-data-from-kazakhstan": {
+  "slug": "insights/fda-data-from-kazakhstan",
+  "over": false,
+  "hot": false,
+  "modified": "2026-12-19"
+ },
+ "insights__fda-september-2026-statement": {
+  "slug": "insights/fda-september-2026-statement",
+  "over": false,
+  "hot": false,
+  "modified": "2026-12-19"
+ },
+ "insights__personal-data-and-sample-export": {
+  "slug": "insights/personal-data-and-sample-export",
+  "over": false,
+  "hot": false,
+  "modified": "2026-12-19"
+ },
+ "insights__phase-1-in-kazakhstan": {
+  "slug": "insights/phase-1-in-kazakhstan",
+  "over": false,
+  "hot": false,
+  "modified": "2026-12-19"
+ },
+ "team": {
+  "slug": "team",
+  "over": true,
+  "hot": false
+ },
+ "terms": {
+  "slug": "terms",
+  "over": false,
+  "hot": false
+ },
+ "compliance": {
+  "slug": "compliance",
+  "over": false,
+  "hot": false
+ },
+ "contact": {
+  "slug": "contact",
+  "over": false,
+  "hot": true
+ },
+ "sources": {
+  "slug": "sources",
+  "over": false,
+  "hot": false
+ },
+ "privacy": {
+  "slug": "privacy",
+  "over": false,
+  "hot": false
+ },
+ "404": {
+  "slug": "404",
+  "over": false,
+  "hot": false
+ }
+}
