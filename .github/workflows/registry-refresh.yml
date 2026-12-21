@@ -14,7 +14,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
   issues: write
 
 concurrency:
@@ -51,10 +50,8 @@ jobs:
       - name: Copy the build into the live site
         run: python3 source/scripts/publish_sync.py source/site live
 
-      - name: Publish
+      - name: Publish  # the push to main starts the GitHub Pages deploy
         if: env.PUBLISH == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -e
           git config --global user.name "github-actions[bot]"
@@ -67,7 +64,6 @@ jobs:
           if git -C live diff --cached --quiet; then echo "The live site is already up to date."; exit 0; fi
           git -C live commit -q -m "Refresh ClinicalTrials.gov figures as of $DATE"
           git -C live push -q origin HEAD:main
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo "The push starts the Pages build."
 
       - name: Push a preview instead
         if: env.PUBLISH != 'true'
