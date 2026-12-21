@@ -1,0 +1,1342 @@
+{
+ "checked": "2026-12-21",
+ "all": {
+  "total": 295,
+  "interventional": 180,
+  "open": 63
+ },
+ "studies": [
+  {
+   "nct": "NCT00410306",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "IPASS Nebido",
+   "title": "Use of Nebido® to Assess Tolerability and Treatment Outcomes in Daily Clinical Practice",
+   "conditions": [
+    "Male",
+    "Hypogonadism"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00489190",
+   "company": "Sanofi",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE4"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "APIDRA Registration Study",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00696813",
+   "company": "Johnson & Johnson",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "PILAR",
+   "title": "Observational Study to Assess Outcomes During Antipsychotic Treatment With Paliperidone ER or Other Oral Antipsychotics",
+   "conditions": [
+    "Schizophrenia"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Petropavlovsc",
+    "Shymkent",
+    "Taldykorgan"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00812175",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "GIDEON",
+   "title": "Global Investigation of Therapeutic Decisions in Hepatocellular Carcinoma and of Its Treatment With Sorafenib",
+   "conditions": [
+    "Carcinoma, Hepatocellular"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00846911",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "AVANTI - Avelox® in Acute Exacerbations of chroNic bronchiTIs",
+   "conditions": [
+    "Bronchitis, Chronic"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00874926",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "EFFEKT - Efficacy and Safety of Long-term Treatment With KOGENATE Bayer/FS",
+   "conditions": [
+    "Hemophilia A"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00882453",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "BEGIN",
+   "title": "Physical Activity and Fatigue in Early Multiple Sclerosis (MS)",
+   "conditions": [
+    "Multiple Sclerosis"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00883662",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "Mirena Observational Program",
+   "conditions": [
+    "Contraception",
+    "Menorrhagia",
+    "Endometrial Hyperplasia",
+    "Estrogen Replacement Therapy"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT00987792",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "CAPRIVI: Community Acquired Pneumonia: Treatment With Avelox® in Hospitalized Patients",
+   "conditions": [
+    "Pneumonia"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01061567",
+   "company": "Boehringer Ingelheim",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "Assessment of the Safety and Efficacy of Pramipexole Extended Release in Patients With Parkinson's Disease in Routine Clinical Practice",
+   "conditions": [
+    "Parkinson's Disease"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01095081",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "GARDIAN",
+   "title": "GARDIAN, Gadovist in Routine Diagnostic Magnetic Resonance Imaging Administration in Non-selected Patients",
+   "conditions": [
+    "Magnetic Resonance Imaging",
+    "Magnetic Resonance Angiography"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01106118",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "REVITALISE",
+   "title": "Therapeutic Effectiveness of Vardenafil in Patients With Erectile Dysfunction and Metabolic Syndrome in Daily Clinical Practice",
+   "conditions": [
+    "Erectile Dysfunction"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01144728",
+   "company": "Sanofi",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE4"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "AMIT KZ",
+   "title": "Initiation and Titration of Amaryl",
+   "conditions": [
+    "Diabetes Mellitus, Type 2"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01254279",
+   "company": "Sanofi",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "Early Access to Cabazitaxel in Patients With Metastatic Hormone Refractory Prostate Cancer Previously Treated With a Docetaxel-containing Regimen",
+   "conditions": [
+    "Prostate Cancer Metastatic"
+   ],
+   "cities": [
+    "Almaty",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01282203",
+   "company": "AbbVie",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "SEVOPROTECTION",
+   "title": "Evaluation of Volatile Induction and Maintenance Anesthesia (VIMA) With Sevorane in Adult Patients Required General Anesthesia for Surgery in Terms of Quality of Anesthesia and Its Influence on Cardiovascular System in Common Clinical Practice",
+   "conditions": [
+    "Anesthesia, General"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Kokshetau",
+    "Kostanay",
+    "Kyzylorda",
+    "Oral",
+    "Semey",
+    "Shymkent",
+    "Zhezqazghan"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01335373",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "Observational Program Neo-Penotran® Forte",
+   "conditions": [
+    "Vaginal Candidiasis",
+    "Bacterial Vaginosis",
+    "Trichomonal Vaginitis"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01491100",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "CogniPlus",
+   "title": "Noninterventional Study Assessing Cognitive Function and Physical Activity in People With Multiple Sclerosis",
+   "conditions": [
+    "Multiple Sclerosis"
+   ],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01582854",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "ARTEMIDA",
+   "title": "Efficacy and Safety of Actovegin in Post-stroke Cognitive Impairment (PSCI)",
+   "conditions": [
+    "Post-Stroke Cognitive Impairment (PSCI)"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01595724",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "DIVA",
+   "title": "Daily Practice Treatment and Influence of Visanne on the Patient Assessment of Quality of Life",
+   "conditions": [
+    "Endometriosis"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01638000",
+   "company": "Astellas",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "BEYOND",
+   "title": "A Study to Evaluate the Efficacy and Safety of Mirabegron Compared to Solifenacin in Patients With Overactive Bladder Who Were Previously Treated With Another Medicine But Were Not Satisfied With That Treatment.",
+   "conditions": [
+    "Urologic Diseases",
+    "Urinary Bladder, Overactive",
+    "Urinary Bladder Diseases"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01711216",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "Treatment Regimen in Menstrual Cycle Regularization and Persistence in Routine Clinical Practice in Russia, Ukraine, Kazakhstan and Uzbekistan",
+   "conditions": [
+    "Irregular Menstrual Cycle"
+   ],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01732692",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "Evaluation of the Efficacy, Safety and Tolerance of Experimental Morning-only MOVIPREP® Bowel Preparation in Comparison With Split-dose With Nocturnal Pause MOVIPREP® Bowel Preparation",
+   "conditions": [
+    "Bowel Preparation Prior to Endoscopic, Radiological and Other Examinations as Well as to Surgical Procedures Which Require Empty Bowel."
+   ],
+   "cities": [
+    "Alma-Ata"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01774786",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "JACOB",
+   "title": "A Study of Pertuzumab in Combination With Trastuzumab and Chemotherapy in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Metastatic Gastroesophageal Junction or Gastric Cancer",
+   "conditions": [
+    "Gastric Cancer"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01800006",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "XANTUS-EL",
+   "title": "Xarelto for Prevention of Stroke in Patients With Atrial Fibrillation in Latinamerica and EMEA Region",
+   "conditions": [
+    "Atrial Fibrillation"
+   ],
+   "cities": [
+    "Many Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01926912",
+   "company": "Johnson & Johnson",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "HOSPIPalm",
+   "title": "A Study of Usage of Paliperidone Palmitate in Patients With Schizophrenia in a Hospital Setting",
+   "conditions": [
+    "Schizophrenia"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Kyzylorda",
+    "Oskemen",
+    "Taraz"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT01933945",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "OPTIMIS",
+   "title": "Outcomes of HCC (Hepatocellular Carcinoma) Patients Treated With TACE (Transarterial Chemoembolization) and Early, Not Early or Not at All Followed by Sorafenib",
+   "conditions": [
+    "Carcinoma, Hepatocellular"
+   ],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02010216",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE4"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "A Study of RoActemra/Actemra (Tocilizumab) in Adult Patients With Rheumatoid Arthritis (SVOBODA Programme)",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Oskemen",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02115269",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "PRESTO",
+   "title": "IndoProCaf Effervescent Tablets Effectiveness in Acute Treatment of Migraine and/or Episodic Tension-type Headache and Patients' Satisfaction With the Treatment in Routine Clinical Practice",
+   "conditions": [
+    "Headache Disorders, Primary",
+    "Migraine With Aura",
+    "Migraine Without Aura",
+    "Tension-Type Headache"
+   ],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Kostanay",
+    "Semey",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02170363",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "NA"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "HM3 CE Mark",
+   "title": "HeartMate 3™ CE Mark Clinical Investigation Plan",
+   "conditions": [
+    "Advanced Refractory Left Ventricular Heart Failure"
+   ],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": true
+  },
+  {
+   "nct": "NCT02194166",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "ESCAPE",
+   "title": "A Study to Investigate the Tolerability of Subcutaneous (SC) Trastuzumab Administration in Participants With Human Epidermal Growth Factor Receptor 2 (HER2) Positive Early Breast Cancer (eBC) Using Either a Single-Use Injection Device or Manual Administration",
+   "conditions": [
+    "Breast Cancer"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02210819",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "XALIA LEA",
+   "title": "Treatment of Venous Thromboembolism (VTE) With Either Rivaroxaban or Current Standard of Care Therapy",
+   "conditions": [
+    "Deep Vein Thrombosis (DVT)",
+    "Pulmonary Embolism (PE)"
+   ],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02497950",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "ELEVATE™",
+   "title": "HeartMate 3 ELEVATE™ Registry",
+   "conditions": [
+    "Heart Failure",
+    "Cardiovascular Disease",
+    "Ventricular Dysfunction"
+   ],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": true
+  },
+  {
+   "nct": "NCT02629159",
+   "company": "AbbVie",
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "SELECT-COMPARE",
+   "title": "A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and Who Have an Inadequate Response to Methotrexate",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "cities": [
+    "Astana",
+    "Karaganda",
+    "Semey",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02637050",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "EMEA CTEPH",
+   "title": "A Study Investigating Routine Practice of Chronic Thromboembolic Pulmonary Hypertension Management in EMEA Countries",
+   "conditions": [
+    "Hypertension, Pulmonary"
+   ],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02675426",
+   "company": "AbbVie",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "SELECT-NEXT",
+   "title": "A Study Comparing Upadacitinib (ABT-494) to Placebo in Adults With Rheumatoid Arthritis on a Stable Dose of Conventional Synthetic Disease-Modifying Antirheumatic Drugs (csDMARDs) Who Have an Inadequate Response to csDMARDs Alone",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02706873",
+   "company": "AbbVie",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "SELECT-EARLY",
+   "title": "A Study to Compare Upadacitinib (ABT-494) Monotherapy to Methotrexate (MTX) Monotherapy in Adults With Rheumatoid Arthritis (RA) Who Have Not Previously Taken Methotrexate",
+   "conditions": [
+    "Rheumatoid Arthritis"
+   ],
+   "cities": [
+    "Astana",
+    "Karaganda",
+    "Semey",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02756819",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "International Multicenter, Observational, Non-Interventional Prospective Study of Azilsartan Medoxomil in Participants With Arterial Hypertension Who Are Overweight or Obese in the Russian Federation and The Republic of Kazakhstan",
+   "conditions": [
+    "Hypertension"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Semey"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT02832544",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "INVICTUS-VKA",
+   "title": "INVestIgation of rheumatiC AF Treatment Using Vitamin K Antagonists, Rivaroxaban or Aspirin Studies, Non-Inferiority",
+   "conditions": [
+    "Rheumatic Heart Disease"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03022461",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "HM3 CE LTFU",
+   "title": "HeartMate 3 CE Mark Study Long Term Follow-up",
+   "conditions": [
+    "Advanced Refractory Left Ventricular Heart Failure"
+   ],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": true
+  },
+  {
+   "nct": "NCT03191786",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "IPSOS",
+   "title": "A Study of Atezolizumab Compared With a Single-Agent Chemotherapy in Treatment Naïve Participants With Locally Advanced or Recurrent or Metastatic Non-Small Cell Lung Cancer Who Are Deemed Unsuitable For Platinum-Doublet Chemotherapy",
+   "conditions": [
+    "Non-Small Cell Lung Cancer"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03222167",
+   "company": "MSD",
+   "overall": "UNKNOWN",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "Open-Label Efficacy and Safety Study of the Elbasvir/ Grazoprevir Fixed Dose Combination Patients With Chronic HCV GT1b",
+   "conditions": [
+    "Chronic Hepatitis C Genotype 1B",
+    "Metabolic Syndrome",
+    "Fibrosis, Liver",
+    "Cirrhoses, Liver"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03371017",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "IMpassion132",
+   "title": "A Study of the Efficacy and Safety of Atezolizumab Plus Chemotherapy for Patients With Early Relapsing Recurrent Triple-Negative Breast Cancer",
+   "conditions": [
+    "Triple Negative Breast Neoplasms"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03446495",
+   "company": "Johnson & Johnson",
+   "overall": "UNKNOWN",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "Renaissance",
+   "title": "An Observational Study of Combination of Pegylated Liposomal Doxorubicin and Trabectedin in Routine Practice in Patients With Recurrent Partial-platinum Sensitive Ovarian Cancer",
+   "conditions": [
+    "Ovarian Cancer"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Kyzylorda",
+    "Oral",
+    "Oskemen",
+    "Petropavl",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03456076",
+   "company": "Roche",
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "A Study Comparing Adjuvant Alectinib Versus Adjuvant Platinum-Based Chemotherapy in Patients With ALK Positive Non-Small Cell Lung Cancer",
+   "conditions": [
+    "Carcinoma, Non-Small-Cell Lung"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03469349",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "APOLLO",
+   "title": "Actovegin 12-Week Treatment Given First Intravenously and Subsequently Orally in Participants With Peripheral Arterial Occlusive Disease Fontaine Stage IIB",
+   "conditions": [
+    "Peripheral Arterial Diseases"
+   ],
+   "cities": [
+    "Astana",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03532932",
+   "company": "Takeda",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "INTENT",
+   "title": "A Study to Evaluate Disease Control and Treatment Pattern in Participants With Moderate to Severe Inflammatory Bowel Disease (IBD) in Real Life Practice",
+   "conditions": [
+    "Colitis, Ulcerative",
+    "Crohn Disease",
+    "Inflammatory Bowel Diseases"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT03549754",
+   "company": "AstraZeneca",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "iCaReMe",
+   "title": "iCaReMe Global Registry: Multinational Real-world Evidence in Cardiorenal and Metabolic Diseases",
+   "conditions": [
+    "Type 2 Diabetes",
+    "Hypertension",
+    "Chronic Kidney Disease",
+    "Heart Failure"
+   ],
+   "cities": [
+    "Aktobe",
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT04069156",
+   "company": "Abbott",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "NA"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "The ARIES HeartMate 3 Pump IDE Study",
+   "conditions": [
+    "Heart Failure"
+   ],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": true
+  },
+  {
+   "nct": "NCT04249297",
+   "company": "Abbott",
+   "overall": "UNKNOWN",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "IRIS",
+   "title": "Predictors of Pregnancy Rate in Assisted Reproductive Technology According to Actual Guidelines",
+   "conditions": [
+    "Infertility"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT04338321",
+   "company": "Johnson & Johnson",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "ESCAPE-TRD",
+   "title": "A Long-term Comparison of Esketamine Nasal Spray Versus Quetiapine Extended Release, Both in Combination With a Selective Serotonin Reuptake Inhibitor/Serotonin-Norepinephrine Reuptake Inhibitor, in Participants With Treatment Resistant Major Depressive Disorder",
+   "conditions": [
+    "Depressive Disorder, Major"
+   ],
+   "cities": [
+    "Almaty",
+    "Nur-Sultan",
+    "Oskemen"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT05062044",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "A Study to Gather Information About the Progress and Outcomes of Pregnancy in Women Using Various Vitamin Support Plans Before and During Pregnancy",
+   "conditions": [
+    "Prevention of Vitamin Deficiency During and/or Before Pregnancy"
+   ],
+   "cities": [
+    "Multiple Locations"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT05587296",
+   "company": "Bayer",
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "OASIS-4",
+   "title": "A Study to Learn More About How Well Elinzanetant Works and How Safe it is Compared to Placebo for the Treatment of Hot Flashes Caused by Anti-cancer Therapy in Women With, or at High Risk for Developing Hormone-receptor Positive Breast Cancer",
+   "conditions": [
+    "Vasomotor Symptoms Caused by Adjuvant Endocrine Therapy in Women With, or at High Risk for Developing Hormone-receptor Positive Breast Cancer",
+    "Hot Flashes"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT05642325",
+   "company": "Roche",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "Sandcat",
+   "title": "Vamikibart in Participants With Uveitic Macular Edema",
+   "conditions": [
+    "Uveitic Macular Edema"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT05686070",
+   "company": "Bayer",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "OCEANIC-STROKE",
+   "title": "A Study to Test Asundexian for Preventing a Stroke Caused by a Clot in Participants After an Acute Ischemic Stroke or After a High-risk Transient Ischemic Attack, a So-called Mini Stroke",
+   "conditions": [
+    "Prevention of Ischemic Stroke",
+    "Acute Non-cardioembolic Ischemic Stroke",
+    "High-risk Transient Ischemic Attack"
+   ],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06077864",
+   "company": "Boehringer Ingelheim",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "A Study to Test the Effect of Survodutide (BI 456906) on Cardiovascular Safety in People With Overweight or Obesity (SYNCHRONIZE™ - CVOT)",
+   "conditions": [
+    "Obesity"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06226883",
+   "company": "Eli Lilly",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "COMPLETED",
+    "RECRUITING"
+   ],
+   "phases": [
+    "PHASE2"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "GARNET",
+   "title": "A Phase 2 Study to Evaluate MORF-057 in Adults With Moderately to Severely Active Crohn's Disease",
+   "conditions": [
+    "Inflammatory Bowel Diseases",
+    "Crohn's Disease"
+   ],
+   "cities": [
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06314282",
+   "company": "AstraZeneca",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "ACTIVE_NOT_RECRUITING",
+    "WITHDRAWN"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "INTERSTELLAR",
+   "title": "INTERSTELLAR - International Study Evaluating Lupus Outcomes After Anifrolumab Real World Use",
+   "conditions": [
+    "Systemic Lupus Erythematosus (SLE)"
+   ],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Pavlodar",
+    "Semey",
+    "Shymkent"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06632444",
+   "company": "Boehringer Ingelheim",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "LIVERAGE™: A Study to Test Whether Survodutide Helps People With a Liver Disease Called NASH/MASH Who Have Moderate or Advanced Liver Fibrosis",
+   "conditions": [
+    "Metabolic Dysfunction Associated Steatohepatitis (MASH)",
+    "Liver Fibrosis"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06632457",
+   "company": "Boehringer Ingelheim",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "RECRUITING"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "LIVERAGE™ - Cirrhosis: A Study to Test Whether Survodutide Helps People With a Liver Disease Called NASH/MASH Who Have Cirrhosis",
+   "conditions": [
+    "Metabolic Dysfunction Associated Steatohepatitis"
+   ],
+   "cities": [
+    "Almaty"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06744335",
+   "company": "AstraZeneca",
+   "overall": "COMPLETED",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "D1843R00359",
+   "title": "Prospective Observational Multicenter Study of Patients With AH and CKD Markers in Kazakhstan (PROGRESS-CKD)",
+   "conditions": [
+    "Rate of CKD Diagnosis in Patients With AH and CKD Markers",
+    "Demographic and Clinical Characteristics for Those Patients",
+    "Routine Therapy Before and After the Diagnosis of CKD"
+   ],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Esik",
+    "Karaganda",
+    "Kostanay",
+    "Semey",
+    "Shymkent",
+    "Stepnogorsk",
+    "Temirlanovka",
+    "Turkestan",
+    "Uzynaghash"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06872892",
+   "company": "Boehringer Ingelheim",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "ACTIVE_NOT_RECRUITING"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "The AIRTIVITY™ Study: A Study to Find Out Whether BI 1291583 Helps People With Bronchiectasis",
+   "conditions": [
+    "Bronchiectasis"
+   ],
+   "cities": [
+    "Astana",
+    "Karaganda"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT06899633",
+   "company": "AstraZeneca",
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "Multicenter, Observational, Descriptive Study of the Diagnosis, Course and Treatment of Patients With SLE in Routine Practice in Kazakhstan: a Registry Study With Retrospective and Prospective Components.",
+   "conditions": [
+    "Description of SLE Activity in Patients in Routine Practice in the Republic of Kazakhstan",
+    "Description of the Course of SLE in Patients in the Republic of Kazakhstan",
+    "Description of Methods and Approaches to the Treatment of Patients With SLE in the Republic of Kazakhstan"
+   ],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Pavlodar",
+    "Semey",
+    "Shymkent",
+    "Taldykorgan",
+    "Taraz"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT07361302",
+   "company": "Boehringer Ingelheim",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "NOT_YET_RECRUITING"
+   ],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "TENACITY",
+   "title": "A Study to Test if Tenecteplase Helps People to Recover From an Acute Stroke When Given More Than 4.5 Hours After the Person Was Last Seen Well",
+   "conditions": [
+    "Acute Ischemic Stroke"
+   ],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT07593196",
+   "company": "AstraZeneca",
+   "overall": "RECRUITING",
+   "kz_status": [
+    "NOT_YET_RECRUITING",
+    "RECRUITING"
+   ],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "HER2-positive Metastatic Breast Cancer in Kazakhstan",
+   "conditions": [
+    "Metastatic Breast Cancer"
+   ],
+   "cities": [
+    "Aktobe",
+    "Almaty",
+    "Astana",
+    "Karaganda",
+    "Oral",
+    "Petropavl",
+    "Semey",
+    "Shymkent",
+    "Taraz"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT07868107",
+   "company": "Takeda",
+   "overall": "NOT_YET_RECRUITING",
+   "kz_status": [],
+   "phases": [],
+   "type": "OBSERVATIONAL",
+   "acronym": "",
+   "title": "A Study of Secondary Immunodeficiencies in Adults With Blood Cancers in Kazakhstan Who Have a Weakened Immune System (K-SIDE Study)",
+   "conditions": [
+    "Secondary Immunodeficiency (SID)"
+   ],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": false
+  },
+  {
+   "nct": "NCT07915219",
+   "company": "Boehringer Ingelheim",
+   "overall": "NOT_YET_RECRUITING",
+   "kz_status": [],
+   "phases": [
+    "PHASE3"
+   ],
+   "type": "INTERVENTIONAL",
+   "acronym": "",
+   "title": "A Study to Learn How Well People With Bronchiectasis Tolerate Continued Treatment With Verducatib After Earlier Studies (AIRTIVITY®-ON)",
+   "conditions": [
+    "Bronchiectasis"
+   ],
+   "cities": [
+    "Astana"
+   ],
+   "heartmate": false
+  }
+ ]
+}
