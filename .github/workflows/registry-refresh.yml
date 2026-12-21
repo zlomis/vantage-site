@@ -28,13 +28,13 @@ jobs:
       PUBLISH: ${{ github.event_name == 'schedule' || inputs.publish }}
     steps:
       - name: Check out the live site
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
           path: live
 
       - name: Check out the build source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: source
           path: source
