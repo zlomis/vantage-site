@@ -719,3 +719,8 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 @media (min-width:1081px){.intro-grid{display:grid;grid-template-columns:minmax(0,720px) minmax(0,1fr);gap:56px;align-items:start}.intro-grid .box{margin:6px 0 0}}
 @media (max-width:900px){.intro-grid{margin-bottom:32px}}
 .prose .srcs{padding-left:0;margin:32px 0 0}.prose .srcs li{margin:0}
+
+/* Contact form: NDA request */
+.ff-check{display:flex;align-items:flex-start;gap:10px;font-weight:400;cursor:pointer}
+.ff-check input{flex:none;width:20px;height:20px;min-height:0;margin:2px 0 0}
+.ff-nda .hint{margin-left:30px}
