@@ -13,6 +13,8 @@ async def main():
         h = await pg.evaluate('document.body.scrollHeight')
         for y in range(0, h, 700):
             await pg.evaluate(f'window.scrollTo(0,{y})'); await pg.wait_for_timeout(60)
+        # links must point to the live site, not the local server the page is printed from
+        await pg.evaluate("document.querySelectorAll('a[href]').forEach(a => { if (a.origin === location.origin) a.href = 'https://vantage-ct.com' + a.pathname + a.hash; })")
         await pg.evaluate("window.dispatchEvent(new Event('beforeprint'))")
         await pg.pdf(path=OUT, format='Letter', print_background=False, display_header_footer=True,
                      header_template='<span></span>',
