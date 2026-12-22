@@ -117,17 +117,10 @@
     }));
   });
 
-  // Newsletter: the live site opens the MailerLite subscribe page with the email filled in
-  d.querySelectorAll('form[data-newsletter]').forEach(f => f.addEventListener('submit', e => {
-    if (LIVE) { if (window.plausible) window.plausible('Newsletter Signup'); return; }
-    e.preventDefault();
-    const s = f.querySelector('.nl-status');
-    if (s) s.textContent = 'This is a preview, so nothing was sent. On vantage-ct.com this opens our sign-up page with your email filled in.';
+  // Newsletter: the button opens the MailerLite sign-up page
+  d.querySelectorAll('[data-newsletter]').forEach(a => a.addEventListener('click', () => {
+    if (LIVE && window.plausible) window.plausible('Newsletter Signup');
   }));
-  d.querySelectorAll('form[data-newsletter] input[type=email]').forEach(i => {
-    i.addEventListener('invalid', () => i.setCustomValidity(i.validity.valueMissing ? 'Enter your email address.' : (i.validity.typeMismatch ? 'Enter an email address, such as you@company.com.' : '')));
-    i.addEventListener('input', () => i.setCustomValidity(''));
-  });
 
   // Timeline: shortest and longest case, with site contracting alongside the regulatory review
   d.querySelectorAll('[data-timeline]').forEach(fig => {
