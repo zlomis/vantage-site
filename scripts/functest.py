@@ -81,10 +81,8 @@ async def main():
         ok('back returns to step 1', step == 0, str(step))
         # Newsletter in preview
         await pg.goto(B + 'insights/index.html')
-        await pg.fill('form[data-newsletter] input[type=email]', 'test@example.com')
-        await pg.click('form[data-newsletter] [type=submit]')
-        msg = await pg.text_content('form[data-newsletter] .nl-status')
-        ok('newsletter shows the preview message', bool(msg and msg.strip()), (msg or '')[:80])
+        href = await pg.get_attribute('a[data-newsletter]', 'href')
+        ok('newsletter button opens the sign-up page', bool(href and 'subscribepage.io' in href), href or '')
         # Print opens the FAQ
         await pg.goto(B + 'how-it-works/index.html')
         await pg.evaluate("window.dispatchEvent(new Event('beforeprint'))")
