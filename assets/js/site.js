@@ -31,18 +31,35 @@
     window.addEventListener('scroll', solid, { passive: true });
   }
 
-  // Film: plays in place on the live site; elsewhere it opens on Vimeo
+  // Film: plays in place on the live site; elsewhere it opens on YouTube.
+  // When it ends, the player closes and the still comes back, so no suggested videos show
   d.querySelectorAll('[data-film]').forEach(link => {
     if (!LIVE) { link.target = '_blank'; link.rel = 'noopener'; }
     link.addEventListener('click', e => {
       if (!LIVE) return;
       e.preventDefault();
       const f = d.createElement('iframe');
-      f.src = link.dataset.film;
+      const origin = new URL(link.dataset.film).origin;
+      f.src = link.dataset.film + '&origin=' + encodeURIComponent(location.origin);
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
       f.title = 'Film: Inside a public hospital in Astana';
       f.allow = 'autoplay; fullscreen; picture-in-picture';
       f.allowFullscreen = true;
-      link.parentNode.appendChild(f);
+      const box = link.parentNode;
+      const onMessage = m => {
+        if (m.origin !== origin || m.source !== f.contentWindow) return;
+        let p; try { p = JSON.parse(m.data); } catch (_) { return; }
+        const state = p.event === 'onStateChange' ? p.info : p.info && p.info.playerState;
+        if (state !== 0) return;
+        window.removeEventListener('message', onMessage);
+        const back = d.activeElement === f;
+        f.remove();
+        box.appendChild(link);
+        if (back) link.focus({ preventScroll: true });
+      };
+      window.addEventListener('message', onMessage);
+      f.addEventListener('load', () => f.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 'film', channel: 'widget' }), origin));
+      box.appendChild(f);
       link.remove();
       f.focus();
     });
