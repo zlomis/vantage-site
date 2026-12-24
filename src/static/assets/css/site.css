@@ -312,6 +312,7 @@ html.menu-open body::after{content:"";position:fixed;inset:0;z-index:39;backgrou
 .film-play{text-decoration:none;position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px;padding:48px;border:0;background:none;color:#fff;text-align:left;font:inherit;cursor:pointer}
 .film-play .pb{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:transform .2s,background .2s}
 .film-play .pb svg{width:26px;height:26px;margin-left:4px}
+.film-play:hover{color:#fff}
 .film-play:hover .pb{transform:scale(1.06);background:rgba(255,255,255,.24)}
 .film-play:focus-visible{outline:3px solid #fff;outline-offset:-9px;border-radius:24px}
 .film-play strong{font-size:clamp(1.5rem,2.6vw,2.25rem);font-weight:400;line-height:1.15}
