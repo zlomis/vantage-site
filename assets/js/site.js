@@ -46,8 +46,10 @@
       f.allow = 'autoplay; fullscreen; picture-in-picture';
       f.allowFullscreen = true;
       const box = link.parentNode;
+      let heard = false;
       const onMessage = m => {
         if (m.origin !== origin || m.source !== f.contentWindow) return;
+        heard = true;
         let p; try { p = JSON.parse(m.data); } catch (_) { return; }
         const state = p.event === 'onStateChange' ? p.info : p.info && p.info.playerState;
         if (state !== 0) return;
@@ -58,7 +60,16 @@
         if (back) link.focus({ preventScroll: true });
       };
       window.addEventListener('message', onMessage);
-      f.addEventListener('load', () => f.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 'film', channel: 'widget' }), origin));
+      // Ask the player to report its state, again until it answers
+      let tries = 0;
+      f.addEventListener('load', () => {
+        const ask = () => {
+          if (heard || !f.isConnected || tries++ > 40) return;
+          f.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 'film', channel: 'widget' }), origin);
+          setTimeout(ask, 250);
+        };
+        ask();
+      });
       box.appendChild(f);
       link.remove();
       f.focus();
