@@ -386,6 +386,7 @@ html.menu-open body::after{content:"";position:fixed;inset:0;z-index:39;backgrou
 .ic-top.blue{background:var(--blue)}
 .icards .ic:nth-child(3n+1) .ic-top{background:radial-gradient(120% 140% at 100% 0%,#1E4FC4 0%,#0B1230 62%)}
 .icards .ic:nth-child(3n+2) .ic-top{background:radial-gradient(120% 140% at 0% 100%,#1B6BF5 0%,#0B1230 58%)}
+@media (min-width:901px){.icards.n2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .icards .ic:nth-child(3n) .ic-top{background:linear-gradient(135deg,#0B1230 30%,#163A8C)}
 .ic-top.photo{position:relative;isolation:isolate;background:var(--navy)}
 .ic-top.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
