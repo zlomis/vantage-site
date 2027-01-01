@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-21",
+ "checked": "2027-01-01",
  "all": {
-  "total": 295,
+  "total": 296,
   "interventional": 180,
-  "open": 63
+  "open": 65
  },
  "studies": [
   {
@@ -279,8 +279,8 @@
     "Astana",
     "Kokshetau",
     "Kostanay",
-    "Kyzylorda",
     "Oral",
+    "Qyzylorda",
     "Semey",
     "Shymkent",
     "Zhezqazghan"
@@ -471,8 +471,8 @@
    "cities": [
     "Almaty",
     "Astana",
-    "Kyzylorda",
     "Oskemen",
+    "Qyzylorda",
     "Taraz"
    ],
    "heartmate": false
@@ -831,10 +831,10 @@
    "cities": [
     "Almaty",
     "Astana",
-    "Kyzylorda",
     "Oral",
     "Oskemen",
     "Petropavl",
+    "Qyzylorda",
     "Shymkent"
    ],
    "heartmate": false
@@ -1208,10 +1208,8 @@
   {
    "nct": "NCT06872892",
    "company": "Boehringer Ingelheim",
-   "overall": "RECRUITING",
-   "kz_status": [
-    "ACTIVE_NOT_RECRUITING"
-   ],
+   "overall": "ACTIVE_NOT_RECRUITING",
+   "kz_status": [],
    "phases": [
     "PHASE3"
    ],
